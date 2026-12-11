@@ -2,7 +2,7 @@
 
 German-first (with English) website for **Komorebi Papercraft**, a small handmade bookbinding studio in Berlin ([@komorebi.papercraft](https://www.instagram.com/komorebi.papercraft/)).
 
-> **Status: preview / demo mode.** All products are labelled samples, checkout is deliberately disabled (no payment is ever simulated), legal pages are drafts, and search engines are blocked. See [PROJECT_STATUS.md](PROJECT_STATUS.md) and [docs/LAUNCH_CHECKLIST.md](docs/LAUNCH_CHECKLIST.md).
+> **Status: preview / demo mode.** All products are labelled samples, checkout is deliberately disabled (no payment is ever simulated), legal pages are drafts, and search engines are blocked. Preview: hosted on Vercel (project `komorebi-papercraft`, deploys from `main`). See [PROJECT_STATUS.md](PROJECT_STATUS.md) and [docs/LAUNCH_CHECKLIST.md](docs/LAUNCH_CHECKLIST.md).
 
 ## Quick start
 
