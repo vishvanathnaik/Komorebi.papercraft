@@ -18,7 +18,7 @@ export function LogoMark({ className = "h-10 w-10", title }: { className?: strin
 /** Wordmark: KOM ◯ REBI, echoing the linocut business cards. */
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <span className={`inline-flex flex-col items-start leading-none ${className}`}>
+    <span translate="no" className={`notranslate inline-flex flex-col items-start leading-none ${className}`}>
       <span className="flex items-center font-sans text-[1.3rem] font-light tracking-[0.12em]">
         <span>KOM</span>
         <LogoMark className="-mx-1 -my-2 h-11 w-11" />

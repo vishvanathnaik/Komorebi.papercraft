@@ -74,7 +74,7 @@
   },
   "images": [
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1635183783375-98e857771351",
       "alt": {
         "de": "Skizzenbuch Weite im Querformat, aufgeschlagen",
         "en": "Weite landscape sketchbook, open"
@@ -82,7 +82,7 @@
       "placeholderHint": "Skizzenbuch aufgeschlagen mit Zeichnung"
     },
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1774196405737-9ba4db3712ca",
       "alt": {
         "de": "Papierkante im seitlichen Licht",
         "en": "Paper edge in raking light"

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { isStock } from "@/config/stock-photos";
 
 type PhotoProps = {
   src?: string | null;
@@ -41,7 +42,14 @@ export function Photo({
   return (
     <div className={`@container relative overflow-hidden ${tones[tone]} ${className}`} style={{ aspectRatio: ratio }}>
       {src ? (
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
+        <>
+          <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
+          {isStock(src) ? (
+            <span className="absolute bottom-1.5 right-1.5 rounded-sm bg-sumi/55 px-1.5 py-0.5 text-[0.55rem] uppercase tracking-[0.12em] text-washi" title="Symbolfoto / stock photo (Unsplash)">
+              Unsplash
+            </span>
+          ) : null}
+        </>
       ) : (
         <div role="img" aria-label={`${placeholderLabel}: ${alt}`} className="absolute inset-0">
           <div className="komorebi-light komorebi-drift absolute -inset-6" aria-hidden="true" />

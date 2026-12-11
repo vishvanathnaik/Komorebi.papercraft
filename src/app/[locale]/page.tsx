@@ -7,6 +7,7 @@ import { routes } from "@/config/navigation";
 import { business } from "@/config/site";
 import { getFeaturedProducts } from "@/lib/catalog/products";
 import { CATEGORY_IDS } from "@/lib/catalog/schema";
+import { stock } from "@/config/stock-photos";
 import { Photo } from "@/components/Photo";
 import { ProductCard, toCardData } from "@/components/ProductCard";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -54,8 +55,8 @@ export default async function HomePage({ params }: Props) {
           <div className="relative grid grid-cols-6 gap-3">
             <Photo className="col-span-4" src="/images/studio/workbench-book-stack.jpg" ratio="4/5" alt={t.home.hero.imageAlt} hint={t.home.hero.imageHint} placeholderLabel={t.common.photoPlaceholder} priority sizes="(min-width:1024px) 32vw, 66vw" />
             <div className="col-span-2 flex flex-col gap-3 pt-16">
-              <Photo ratio="3/4" tone="moss" alt={t.home.behindTheScenes.hints[1]} hint={t.home.behindTheScenes.hints[1]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
-              <Photo ratio="1/1" tone="bark" alt={t.home.behindTheScenes.hints[2]} hint={t.home.behindTheScenes.hints[2]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
+              <Photo src={stock("workshop")} ratio="3/4" tone="moss" alt={t.home.behindTheScenes.hints[1]} hint={t.home.behindTheScenes.hints[1]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
+              <Photo src={stock("marbled")} ratio="1/1" tone="bark" alt={t.home.behindTheScenes.hints[2]} hint={t.home.behindTheScenes.hints[2]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
             </div>
           </div>
         </div>
@@ -106,7 +107,7 @@ export default async function HomePage({ params }: Props) {
       {/* ───── Craft story ───── */}
       <section className="bg-sumi text-washi" aria-labelledby="craft-title">
         <div className="container-page grid items-center gap-12 py-20 md:py-28 lg:grid-cols-2">
-          <Photo tone="deep" ratio="4/5" alt={t.craft.steps[3].hint} hint={t.craft.steps[3].hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:1024px) 45vw, 100vw" />
+          <Photo src={stock("exposedSpine")} tone="deep" ratio="4/5" alt={t.craft.steps[3].hint} hint={t.craft.steps[3].hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:1024px) 45vw, 100vw" />
           <div>
             <p className="eyebrow text-washi/70">{t.home.craft.eyebrow}</p>
             <h2 id="craft-title" className="mt-3 text-3xl md:text-5xl">{t.home.craft.title}</h2>
@@ -134,7 +135,7 @@ export default async function HomePage({ params }: Props) {
           </div>
           <div className="grid grid-cols-3 gap-3">
             {t.home.behindTheScenes.hints.map((h, i) => (
-              <Photo key={h} ratio={i === 1 ? "3/4" : "1/1"} tone={i === 1 ? "moss" : "light"} alt={h} hint={h} placeholderLabel={t.common.photoPlaceholder} className={i === 1 ? "-mt-10" : ""} sizes="25vw" />
+              <Photo key={h} src={stock((["craftMat", "leatherFlatlay", "paperSheets"] as const)[i])} ratio={i === 1 ? "3/4" : "1/1"} tone={i === 1 ? "moss" : "light"} alt={h} hint={h} placeholderLabel={t.common.photoPlaceholder} className={i === 1 ? "-mt-10" : ""} sizes="25vw" />
             ))}
           </div>
         </div>

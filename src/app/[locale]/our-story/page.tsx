@@ -1,3 +1,4 @@
+import { stock } from "@/config/stock-photos";
 import Link from "next/link";
 import { getDictionary } from "@/i18n";
 import { href, type Locale } from "@/lib/i18n";
@@ -23,7 +24,7 @@ export default async function StoryPage({ params }: { params: Promise<{ locale: 
             <h1 className="mt-3 text-4xl md:text-6xl">{s.title}</h1>
             <p className="mt-6 max-w-xl font-serif text-xl leading-relaxed md:text-2xl">{s.lead}</p>
           </div>
-          <Photo ratio="4/5" tone="bark" alt={s.portraitHint} hint={s.portraitHint} placeholderLabel={t.common.photoPlaceholder} priority sizes="(min-width:1024px) 40vw, 100vw" />
+          <Photo src={stock("craftTable")} ratio="4/5" tone="bark" alt={s.portraitHint} hint={s.portraitHint} placeholderLabel={t.common.photoPlaceholder} priority sizes="(min-width:1024px) 40vw, 100vw" />
         </header>
       </div>
 

@@ -74,7 +74,7 @@
   },
   "images": [
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1630448925000-f014372affc7",
       "alt": {
         "de": "Buchrücken mit sichtbarer Fadenheftung",
         "en": "Book spine with visible stitching"
@@ -82,7 +82,7 @@
       "placeholderHint": "Rücken mit sichtbarer Heftung, Makro"
     },
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1499719371595-a0b67330cea9",
       "alt": {
         "de": "Buch flach aufgeschlagen",
         "en": "Book opened flat"

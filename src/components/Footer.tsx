@@ -23,7 +23,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary }) {
     <footer className="mt-24 bg-sumi text-washi">
       <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr]">
         <div>
-          <p className="flex items-center text-xl font-light tracking-[0.12em] text-washi">
+          <p translate="no" className="notranslate flex items-center text-xl font-light tracking-[0.12em] text-washi">
             <span className="sr-only">Komorebi Papercraft</span>
             <span aria-hidden="true">KOM</span>
             <LogoMark className="-mx-1.5 h-12 w-12 text-light" />

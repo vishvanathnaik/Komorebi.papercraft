@@ -89,7 +89,7 @@
   },
   "images": [
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1603188389888-7b80bd0a7e3e",
       "alt": {
         "de": "Notizbuch Lichtung, Vorderseite",
         "en": "Lichtung notebook, front cover"
@@ -97,7 +97,7 @@
       "placeholderHint": "Cover, frontal, auf Leinen"
     },
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1752010069103-2dac0087b78c",
       "alt": {
         "de": "Notizbuch Lichtung aufgeschlagen, liegt flach",
         "en": "Lichtung notebook open, lying flat"
@@ -105,7 +105,7 @@
       "placeholderHint": "Aufgeschlagen, flach liegend"
     },
     {
-      "src": null,
+      "src": "https://images.unsplash.com/photo-1574330096374-a263e0a4b7f8",
       "alt": {
         "de": "Detail der Fadenheftung am Buchrücken",
         "en": "Detail of the sewn spine"
