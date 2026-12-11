@@ -1,4 +1,3 @@
-import { stock } from "@/config/stock-photos";
 import Link from "next/link";
 import { getDictionary } from "@/i18n";
 import { href, type Locale } from "@/lib/i18n";
@@ -27,7 +26,7 @@ export default async function CraftPage({ params }: { params: Promise<{ locale: 
         {c.steps.map((s, i) => (
           <li key={s.t} className={`grid items-center gap-8 md:grid-cols-2 md:gap-16 ${i % 2 ? "md:[&>*:first-child]:order-2" : ""}`}>
             <div className="relative">
-              <Photo src={stock((["paperSheets", "foldedPages", "signatures", "exposedSpine", "marbledWarm", "press"] as const)[i % 6])} ratio="4/5" tone={(["light", "moss", "bark"] as const)[i % 3]} alt={s.hint} hint={s.hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:768px) 45vw, 100vw" />
+              <Photo motif={(["stack", "signatures", "awl", "needle", "marbled", "press"] as const)[i % 6]} cardTone={(["ochre", "olive", "rust", "moss", "indigo", "brown"] as const)[i % 6]} seed={i + 21} ratio="4/5" tone={(["light", "moss", "bark"] as const)[i % 3]} alt={s.hint} hint={s.hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:768px) 45vw, 100vw" />
               <StepIllustration step={i} className="absolute -bottom-6 right-4 h-24 w-24 rounded-full border border-kraft bg-washi p-4 text-sumi md:-right-6 md:h-28 md:w-28" />
             </div>
             <div>

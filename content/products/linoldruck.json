@@ -1,0 +1,97 @@
+{
+  "id": "linoldruck",
+  "slug": "linoldruck-karten-und-drucke",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": true,
+  "category": "paper-crafts",
+  "name": {
+    "de": "Linoldruck-Karten & Drucke",
+    "en": "Linocut cards & prints"
+  },
+  "shortDescription": {
+    "de": "Von Hand geschnitten und gedruckt – wie die Komorebi-Visitenkarten.",
+    "en": "Hand-carved and hand-printed – like the Komorebi business cards."
+  },
+  "description": {
+    "de": "Neben Büchern schneide und drucke ich Linolschnitte von Hand – jeder Abzug fällt ein wenig anders aus, Farbe und Papierstruktur machen ihn einzigartig.\n\nDu suchst Karten, Visitenkarten oder einen Druck mit eigenem Motiv? Schreib mir, und wir besprechen Motiv, Farben, Auflage und Preis.",
+    "en": "Alongside books I carve and print linocuts by hand – every print comes out a little differently; ink and paper texture make it unique.\n\nLooking for cards, business cards or a print with your own motif? Write to me and we'll talk about motif, colours, quantity and price."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Linoldruck-Illustration: Karten mit Sonnenmotiv",
+        "en": "Linocut illustration: cards with sun motif"
+      },
+      "placeholderHint": "Drucke nebeneinander, von oben",
+      "motif": "cards",
+      "tone": "olive"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Linoldruck-Karten & Drucke, handgedruckt in Berlin",
+      "en": "Linocut cards & prints, hand-printed in Berlin"
+    },
+    "description": {
+      "de": "Handgeschnittene und handgedruckte Linoldruck-Karten und Drucke aus Berlin. Auf Anfrage.",
+      "en": "Hand-carved, hand-printed linocut cards and prints from Berlin. On request."
+    }
+  },
+  "tags": [],
+  "related": [
+    "auftragsarbeiten"
+  ],
+  "sortOrder": 40
+}

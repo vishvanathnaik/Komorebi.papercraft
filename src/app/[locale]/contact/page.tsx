@@ -3,7 +3,6 @@ import { href, type Locale } from "@/lib/i18n";
 import { routes } from "@/config/navigation";
 import { business } from "@/config/site";
 import { staticPageMeta } from "@/lib/page-meta";
-import { emailConfigured } from "@/lib/email";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ContactForm } from "@/components/ContactForm";
@@ -27,7 +26,6 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
           </dl>
         </div>
         <div>
-          {!emailConfigured() ? <p className="mb-6 border-l-2 border-light bg-light-soft/50 px-4 py-3 text-sm">{t.common.demoFormNote}</p> : null}
           <ContactForm locale={locale} />
         </div>
       </div>

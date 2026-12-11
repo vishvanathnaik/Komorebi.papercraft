@@ -70,11 +70,20 @@ export function formatEnquiryEmail(e: Enquiry, ref: string, files: string[]) {
     "── NACHRICHT ────────────────────────",
     e.message || "–",
     "",
-    files.length ? `Referenzbilder: ${files.join(", ")} (im Anhang)` : "Referenzbilder: keine",
+    files.length ? `Referenzbilder: ${files.join(", ")} (im Anhang)` : "",
     e.source ? `Quelle/Markt: ${e.source}` : "",
     "",
     "Antworten: einfach auf diese E-Mail antworten (Reply-To ist die Kundin/der Kunde).",
   ]
     .filter((x) => x !== "")
     .join("\n");
+}
+
+/** Short human-friendly reference, generated in the browser (e.g. "KP-7H3QXN"). */
+export function makeClientReference(prefix = "KP") {
+  const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  let out = "";
+  for (const b of bytes) out += alphabet[b % alphabet.length];
+  return `${prefix}-${out}`;
 }

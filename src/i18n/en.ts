@@ -10,7 +10,7 @@ const en: Dictionary = {
   },
   nav: {
     skip: "Skip to content",
-    shop: "Shop",
+    shop: "What I make",
     collections: "Collections",
     customOrders: "Custom orders",
     story: "About me",
@@ -43,7 +43,7 @@ const en: Dictionary = {
     backToShop: "Back to shop",
     breadcrumb: "Breadcrumb",
     demoBanner:
-      "Preview version: checkout is not yet activated and no payments are accepted. All products are samples.",
+      "Ordering by enquiry: no online payment – I’ll get back to you personally with a suggestion, price and timeframe.",
     vatUnset: "[VAT note to follow – “incl. VAT” or “no VAT charged under § 19 UStG”]",
     vatStandard: "incl. VAT",
     vatKleinunternehmer: "No VAT is charged under § 19 UStG (German small business scheme).",
@@ -117,11 +117,12 @@ const en: Dictionary = {
       eyebrow: "Bookbinding · Berlin",
       title: "Books made slowly.\nStories kept forever.",
       body: "Notebooks, journals and sketchbooks, bound by hand one signature at a time. For the pages you keep.",
-      primary: "Visit the shop",
+      primary: "What I make",
       secondary: "Request a custom book",
       imageHint: "Hero: stack of books in raking light, leaf shadows",
       imageAlt: "A stack of handbound books with colourful cover papers and cloth spines on the workbench, with a bone folder and steel ruler in front",
       marketAlt: "Handbound books with colourful covers laid out on an outdoor market stand",
+      cardAlt: "Linocut card reading KOMOREBI with a sun of carved rays – after the hand-printed business card",
     },
     intro: {
       eyebrow: "Komorebi",
@@ -131,7 +132,18 @@ const en: Dictionary = {
         "That is how I want my books to feel. Not loud, not perfect, but made with attention. Every book starts as a stack of paper and is folded, sewn and covered until it sits in your hand as if it had always belonged there.",
       ],
     },
-    featured: { eyebrow: "From the studio", title: "Selected books", cta: "See all books" },
+    featured: { eyebrow: "From the studio", title: "What I can bind and print for you", cta: "See everything" },
+    process: {
+      eyebrow: "How to order",
+      title: "A book made to your wishes, in three steps",
+      steps: [
+        { t: "You write to me", d: "Via the enquiry form, by email or as a message on Instagram. Tell me what the book is for." },
+        { t: "We agree the details", d: "I’ll reply with questions, a suggestion, price and timeframe. I only start once everything fits." },
+        { t: "I bind your book", d: "By hand, signature by signature. We’ll agree together how it gets to you." },
+      ],
+      cta: "Start an enquiry",
+      instagram: "Prefer to message on Instagram",
+    },
     collections: { eyebrow: "Collections", title: "What will your book be for?" },
     craft: {
       eyebrow: "The craft",
@@ -145,7 +157,7 @@ const en: Dictionary = {
       eyebrow: "Behind the scenes",
       title: "A look at the workbench",
       body:
-        "[PLACEHOLDER: a sentence or two from the founder about the studio – where the work happens, what’s on the table, which tool they reach for most.]",
+        "Sheets of paper, thread, a bone folder and lino blocks – everything here starts with those.",
       hints: ["Workbench from above", "Hands sewing", "Paper stack & bone folder"],
     },
     sustainability: {
@@ -168,7 +180,7 @@ const en: Dictionary = {
       title: "From the studio, almost every day",
       body: "I share new books, half-sewn signatures and market days on Instagram first.",
       cta: "Follow @komorebi.papercraft",
-      note: "Placeholder grid. For real posts, add images to /public/images/instagram (no automatic embed, so no data flows to Instagram without consent).",
+      note: "",
     },
     newsletter: {
       eyebrow: "Post from the studio",
@@ -180,7 +192,7 @@ const en: Dictionary = {
     seoTitle: "Shop – handbound notebooks, journals & sketchbooks",
     seoDescription: "All handmade books and paper goods by Komorebi Papercraft. Filter by collection, availability and price.",
     eyebrow: "Shop",
-    title: "All books",
+    title: "What I make",
     intro: "Every book is made by hand. Small differences in paper, thread and cover are part of it.",
     filterLabel: "Collection",
     all: "All",
@@ -219,7 +231,7 @@ const en: Dictionary = {
     availability: "Availability",
     customisable: "Can be personalised",
     shipping: "Shipping",
-    shippingText: "Shipping costs and delivery times are listed on the shipping page.",
+    shippingText: "We’ll agree collection or shipping when you enquire.",
     handmadeNote: "Made by hand. Small variations in colour and texture belong to the material and are not a defect.",
     related: "Goes well with",
     yes: "Yes",
@@ -264,7 +276,7 @@ const en: Dictionary = {
     howTitle: "How it works",
     how: [
       { t: "Enquiry", d: "You describe your idea. Free and without obligation." },
-      { t: "Conversation", d: "I come back with questions, suggestions and a quote. [Response time to be set by the founder]" },
+      { t: "Conversation", d: "I come back with questions, suggestions and a quote." },
       { t: "Design", d: "Paper, cover and details are agreed before I start." },
       { t: "Making", d: "Your book is made by hand, then shipped or collected." },
     ],
@@ -321,6 +333,11 @@ const en: Dictionary = {
     successTitle: "Thank you – your enquiry has arrived.",
     successBody: "I read every enquiry personally and will get back to you. Your reference:",
     successDemoTitle: "Preview: enquiry validated but not sent",
+    mailtoTitle: "Almost done – please send the email.",
+    mailtoBody: "Your email app opens with your enquiry already written. If it doesn’t, click the button or write directly to",
+    mailtoButton: "Open email",
+    sendError: "Sorry, that didn’t work. Please write to me directly at",
+    referencesNote: "You can send me pictures, sketches or inspiration by email once I’ve replied.",
     successDemoBody: "Nothing is sent in preview mode. This is how the enquiry would reach Komorebi Papercraft:",
     errors: {
       required: "Please fill this in.",
@@ -340,11 +357,10 @@ const en: Dictionary = {
       "Komorebi Papercraft is a small bookbinding studio in Berlin, making notebooks, journals and sketchbooks that you don’t just use, but keep.",
     founderTitle: "The person behind the books",
     founderPlaceholder:
-      "[PLACEHOLDER – to be written by the founder: Who are you? How did you come to bookbinding? What was the first book you bound? What does the craft mean to you?]",
+      "I bind books by hand – Coptic binding most of all, with an exposed spine and visible chain stitches. I cover the boards with marbled paper, papers I paint myself and bookcloth in strong colours. Alongside the books I carve and print linocuts, like the sun on my business cards. And if you have an idea of your own: custom commissions are welcome.",
     whyTitle: "Why by hand?",
     whyBody: [
       "Binding a book by hand takes longer than it needs to – if you only look at the clock. But in that time many decisions are made on purpose: which paper, which thread, how tight the sewing should be.",
-      "[PLACEHOLDER: the founder’s personal motivation, in their own words.]",
     ],
     historyTitle: "An old craft",
     historyBody: [
@@ -393,15 +409,15 @@ const en: Dictionary = {
     eyebrow: "Materials",
     title: "Honest about materials",
     lead:
-      "I want to be open about what my books are made of. That’s why this page only states what the studio can back up. Everything else stays a placeholder until verified.",
+      "I want to be open about what my books are made of. That’s why this page only states what I can back up – anything else I’m happy to answer personally.",
     principleTitle: "My principle",
     principle:
       "No generic environmental promises like “sustainable” or “eco-friendly” without specific evidence. When I say something about a material, I name the source or the certificate.",
     blocks: [
-      { t: "Paper", d: "[PLACEHOLDER: Which papers are used? Manufacturer, supplier, certificate if any (e.g. the supplier’s FSC® licence code) – only with evidence.]" },
-      { t: "Cover & thread", d: "[PLACEHOLDER: cover materials (board, cover paper, cloth) and thread. State origin only if known and verifiable.]" },
-      { t: "Adhesives", d: "[PLACEHOLDER: which adhesives are used? Specific product details only, no blanket statements.]" },
-      { t: "Packaging & shipping", d: "[PLACEHOLDER: how are orders packed? Note: shipping packaging is subject to packaging registration (LUCID). See the legal checklist.]" },
+      { t: "Covers", d: "Marbled paper, painted papers and bookcloth in many colours – from navy and bottle green to orange and burgundy." },
+      { t: "Thread & binding", d: "In Coptic binding the thread stays visible and becomes part of the design. We choose the thread colour together." },
+      { t: "Paper", d: "Which paper goes into your book depends on what you’ll use it for. I’ll name the paper in my suggestion." },
+      { t: "Questions?", d: "Want to know exactly what something is made of? Ask me when you enquire – I’ll only tell you what I know for sure." },
     ],
     wasteTitle: "Less waste, thoughtful production",
     wasteConfirmed: false,
@@ -443,7 +459,7 @@ const en: Dictionary = {
     hello: "Lovely that you stopped by.",
     sub: "Everything from the stand is here – for later, too.",
     links: {
-      shop: { t: "Browse the books", d: "Leaf through the whole catalogue" },
+      shop: { t: "What I make", d: "Books, commissions and linocut prints" },
       custom: { t: "A custom book", d: "Send your idea, no obligation" },
       instagram: { t: "Follow on Instagram", d: "@komorebi.papercraft" },
       newsletter: { t: "Post from the studio", d: "New books & dates by e-mail" },
@@ -467,7 +483,7 @@ const en: Dictionary = {
     emailLabel: "E-mail",
     instagramLabel: "Instagram",
     locationLabel: "Studio",
-    location: "Berlin (collection/visits by appointment only – [to be confirmed by the founder])",
+    location: "Berlin",
     form: {
       name: "Name",
       email: "E-mail",
@@ -489,7 +505,7 @@ const en: Dictionary = {
         items: [
           { q: "Why does no book look exactly the same?", a: "Every book is made by hand. Small differences in paper texture, thread colour or cover come with that. I don’t see them as flaws but as traces of the hand." },
           { q: "Do the books lie flat?", a: "Many sewn books open very wide or completely flat. Whether that applies to a particular book is stated in its product description." },
-          { q: "Which pens can I write or draw with?", a: "That depends on the paper. Each product lists paper and weight. [Founder: add recommendations only for tested combinations.]" },
+          { q: "Which pens can I write or draw with?", a: "That depends on the paper. Tell me in your enquiry what you work with and I’ll choose a suitable paper." },
           { q: "How do I care for my book?", a: "Keep it dry, out of direct sunlight (some papers and cloths fade) and don’t squeeze it into overfull bags. A good book doesn’t need more." },
         ],
       },
@@ -497,7 +513,7 @@ const en: Dictionary = {
         t: "Custom orders",
         items: [
           { q: "How much does a custom book cost?", a: "It depends on format, extent, materials and personalisation. After your enquiry you’ll receive a non-binding quote." },
-          { q: "How long does a custom order take?", a: "[PLACEHOLDER: typical lead time, e.g. in weeks – to be set by the founder.] If you have a fixed date, please mention it in your enquiry." },
+          { q: "How long does a custom order take?", a: "It depends on the project – I’ll give you a timeframe in my reply. If you have a fixed date, please mention it in your enquiry." },
           { q: "Can I return a custom-made book?", a: "For goods made to your personal specifications, the right of withdrawal may be excluded by law. I point this out clearly in the quote before you order." },
         ],
       },
@@ -505,8 +521,8 @@ const en: Dictionary = {
         t: "Orders & shipping",
         items: [
           { q: "Can I pay online?", a: "Not yet. Online checkout is being prepared. Until then you can reserve books by enquiry or visit me at a market." },
-          { q: "Where do you ship to?", a: "[PLACEHOLDER: shipping countries and costs – to be set by the founder.]" },
-          { q: "Can I collect in Berlin?", a: "[PLACEHOLDER: collection yes/no and where – only once confirmed.]" },
+          { q: "Where do you ship to?", a: "We’ll agree shipping and costs when you enquire." },
+          { q: "Can I collect in Berlin?", a: "Tell me where you are and we’ll work out the best way together." },
         ],
       },
     ],
@@ -564,7 +580,7 @@ const en: Dictionary = {
     success:
       "Your withdrawal has been received. A confirmation of receipt showing its content, date and time has been sent to your e-mail address.",
   },
-  notFound: { title: "This page doesn’t exist (any more).", body: "Perhaps it has moved. Here’s where to go next:", home: "Home", shop: "Shop" },
+  notFound: { title: "This page doesn’t exist (any more).", body: "Perhaps it has moved. Here’s where to go next:", home: "Home", shop: "What I make" },
 };
 
 export default en;

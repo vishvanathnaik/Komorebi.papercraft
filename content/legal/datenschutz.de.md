@@ -18,7 +18,7 @@ Zum Schutz vor Spam wird die IP-Adresse beim Absenden von Formularen kurzzeitig 
 
 ## 4. Kontaktformular und Anfragen für Maßanfertigungen
 
-Wenn du uns über ein Formular schreibst, verarbeiten wir deine Angaben (Name, E-Mail, ggf. Telefon, Inhalt der Anfrage, ggf. hochgeladene Referenzbilder), um die Anfrage zu beantworten und ggf. ein Angebot zu erstellen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. lit. f (allgemeine Anfragen). Die Übermittlung erfolgt per E-Mail über [E-Mail-Dienst, z. B. Resend – Anbieter, Sitz und Übermittlungsgrundlage ergänzen]. [Löschfrist ergänzen, z. B. Löschung 6 Monate nach Abschluss der Anfrage, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.]
+Wenn du uns über ein Formular schreibst, verarbeiten wir deine Angaben (Name, E-Mail, ggf. Telefon, Inhalt der Anfrage, um die Anfrage zu beantworten und ggf. ein Angebot zu erstellen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. lit. f (allgemeine Anfragen). Die Formulardaten werden über den Dienst Web3Forms an unser E-Mail-Postfach weitergeleitet [Anbieter, Sitz und Übermittlungsgrundlage von Web3Forms ergänzen und prüfen lassen]; ohne konfigurierten Dienst öffnet sich stattdessen dein eigenes E-Mail-Programm. [Löschfrist ergänzen, z. B. Löschung 6 Monate nach Abschluss der Anfrage, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.]
 
 ## 5. Newsletter
 

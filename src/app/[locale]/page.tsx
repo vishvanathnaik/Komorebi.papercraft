@@ -6,13 +6,10 @@ import { buildMetadata } from "@/lib/seo";
 import { routes } from "@/config/navigation";
 import { business } from "@/config/site";
 import { getFeaturedProducts } from "@/lib/catalog/products";
-import { CATEGORY_IDS } from "@/lib/catalog/schema";
-import { stock } from "@/config/stock-photos";
 import { Photo } from "@/components/Photo";
+import { LinocutHeroCard, LinocutTile, type Motif, type CardTone } from "@/components/Linocut";
 import { ProductCard, toCardData } from "@/components/ProductCard";
 import { SectionHeading } from "@/components/SectionHeading";
-import { NewsletterForm } from "@/components/NewsletterForm";
-import { WithPlaceholders } from "@/components/Placeholder";
 import { upcomingEvents } from "@/lib/events";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -28,7 +25,7 @@ export default async function HomePage({ params }: Props) {
   const { locale: l } = await params;
   const locale = l as Locale;
   const t = getDictionary(locale);
-  const featured = getFeaturedProducts(4).map((p) => toCardData(p, locale, t));
+  const featured = getFeaturedProducts(5).map((p) => toCardData(p, locale, t));
   const nextEvents = upcomingEvents().slice(0, 2);
   const L = (p: string) => href(locale, p);
   const [line1, line2] = t.home.hero.title.split("\n");
@@ -52,12 +49,10 @@ export default async function HomePage({ params }: Props) {
               <Link href={L(routes.custom)} className="btn btn-outline">{t.home.hero.secondary}</Link>
             </div>
           </div>
-          <div className="relative grid grid-cols-6 gap-3">
-            <Photo className="col-span-4" src="/images/studio/workbench-book-stack.jpg" ratio="4/5" alt={t.home.hero.imageAlt} hint={t.home.hero.imageHint} placeholderLabel={t.common.photoPlaceholder} priority sizes="(min-width:1024px) 32vw, 66vw" />
-            <div className="col-span-2 flex flex-col gap-3 pt-16">
-              <Photo src={stock("workshop")} ratio="3/4" tone="moss" alt={t.home.behindTheScenes.hints[1]} hint={t.home.behindTheScenes.hints[1]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
-              <Photo src={stock("marbled")} ratio="1/1" tone="bark" alt={t.home.behindTheScenes.hints[2]} hint={t.home.behindTheScenes.hints[2]} placeholderLabel={t.common.photoPlaceholder} sizes="16vw" />
-            </div>
+          <div className="relative mx-auto w-full max-w-xl py-6">
+            <div aria-hidden="true" className="absolute inset-x-6 top-0 aspect-[340/210] -rotate-6 bg-[#b4583a] shadow-sm" />
+            <div aria-hidden="true" className="absolute inset-x-3 top-3 aspect-[340/210] rotate-3 bg-[#6b4532] shadow-sm" />
+            <LinocutHeroCard tone="olive" label={t.home.hero.cardAlt} className="relative aspect-[340/210] w-full -rotate-1 shadow-[0_18px_40px_-18px_rgba(35,33,29,0.55)]" />
           </div>
         </div>
       </section>
@@ -81,33 +76,41 @@ export default async function HomePage({ params }: Props) {
           <SectionHeading id="featured-title" eyebrow={t.home.featured.eyebrow} title={t.home.featured.title} />
           <Link href={L(routes.shop)} className="link-quiet">{t.home.featured.cta} →</Link>
         </div>
-        <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-5">
           {featured.map((p) => <ProductCard key={p.id} p={p} locale={locale} t={t} />)}
         </div>
       </section>
 
-      {/* ───── Collections ───── */}
-      <section className="container-page pb-20 md:pb-28" aria-labelledby="collections-title">
-        <SectionHeading id="collections-title" eyebrow={t.home.collections.eyebrow} title={t.home.collections.title} />
-        <ul className="mt-10 grid gap-px overflow-hidden border border-kraft bg-kraft sm:grid-cols-2 lg:grid-cols-5">
-          {CATEGORY_IDS.map((c, i) => (
-            <li key={c} className="bg-washi">
-              <Link href={L(routes.category(c))} className="group flex h-full min-h-48 flex-col justify-between p-6 transition-colors hover:bg-light-soft/50">
-                <span className="flex items-center gap-3 font-serif text-sm text-sumi-soft"><span aria-hidden="true" className={`h-3 w-3 rounded-full ${["bg-rust", "bg-olive", "bg-indigo", "bg-ochre", "bg-bottle"][i]}`} />0{i + 1}</span>
-                <span>
-                  <span className="block font-serif text-2xl group-hover:underline">{t.categories[c].name}</span>
-                  <span className="mt-2 block text-sm text-sumi-soft">{t.categories[c].short}</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+      {/* ───── How ordering works ───── */}
+      <section className="border-y border-kraft/70 bg-washi-deep/60" aria-labelledby="process-title">
+        <div className="container-page py-20 md:py-24">
+          <SectionHeading id="process-title" eyebrow={t.home.process.eyebrow} title={t.home.process.title} />
+          <ol className="mt-12 grid gap-10 md:grid-cols-3">
+            {t.home.process.steps.map((st, i) => (
+              <li key={st.t} className="relative">
+                <div className="relative aspect-[3/2] overflow-hidden">
+                  <LinocutTile motif={(["needle", "signatures", "coptic"] as Motif[])[i]} tone={(["ochre", "olive", "rust"] as CardTone[])[i]} seed={i + 3} />
+                </div>
+                <p className="mt-5 font-serif text-sm text-bark">{String(i + 1).padStart(2, "0")}</p>
+                <h3 className="mt-1 font-serif text-2xl">{st.t}</h3>
+                <p className="mt-2 text-sumi-soft">{st.d}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-12 flex flex-wrap gap-3">
+            <Link href={L(routes.custom)} className="btn btn-primary">{t.home.process.cta}</Link>
+            <a href={business.instagramUrl} target="_blank" rel="noopener" className="btn btn-outline">
+              {t.home.process.instagram}
+              <span className="sr-only"> ({locale === "de" ? "öffnet in neuem Tab" : "opens in a new tab"})</span>
+            </a>
+          </div>
+        </div>
       </section>
 
       {/* ───── Craft story ───── */}
       <section className="bg-sumi text-washi" aria-labelledby="craft-title">
         <div className="container-page grid items-center gap-12 py-20 md:py-28 lg:grid-cols-2">
-          <Photo src={stock("exposedSpine")} tone="deep" ratio="4/5" alt={t.craft.steps[3].hint} hint={t.craft.steps[3].hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:1024px) 45vw, 100vw" />
+          <Photo motif="coptic" cardTone="brown" seed={4} ratio="4/5" alt={t.craft.steps[3].hint} hint={t.craft.steps[3].hint} placeholderLabel={t.common.photoPlaceholder} sizes="(min-width:1024px) 45vw, 100vw" />
           <div>
             <p className="eyebrow text-washi/70">{t.home.craft.eyebrow}</p>
             <h2 id="craft-title" className="mt-3 text-3xl md:text-5xl">{t.home.craft.title}</h2>
@@ -121,22 +124,6 @@ export default async function HomePage({ params }: Props) {
               ))}
             </ol>
             <Link href={L(routes.craft)} className="btn mt-10 border border-washi text-washi hover:bg-washi hover:text-sumi">{t.home.craft.cta}</Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ───── Behind the scenes ───── */}
-      <section className="container-page py-20 md:py-28" aria-labelledby="bts-title">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:items-end">
-          <div>
-            <p className="eyebrow">{t.home.behindTheScenes.eyebrow}</p>
-            <h2 id="bts-title" className="mt-3 text-3xl md:text-[2.6rem]">{t.home.behindTheScenes.title}</h2>
-            <p className="mt-5 text-lg text-sumi-soft"><WithPlaceholders text={t.home.behindTheScenes.body} /></p>
-          </div>
-          <div className="grid grid-cols-3 gap-3">
-            {t.home.behindTheScenes.hints.map((h, i) => (
-              <Photo key={h} src={stock((["craftMat", "leatherFlatlay", "paperSheets"] as const)[i])} ratio={i === 1 ? "3/4" : "1/1"} tone={i === 1 ? "moss" : "light"} alt={h} hint={h} placeholderLabel={t.common.photoPlaceholder} className={i === 1 ? "-mt-10" : ""} sizes="25vw" />
-            ))}
           </div>
         </div>
       </section>
@@ -169,7 +156,7 @@ export default async function HomePage({ params }: Props) {
             <p className="eyebrow">{t.home.markets.eyebrow}</p>
             <h2 id="markets-title" className="mt-3 text-3xl md:text-[2.4rem]">{t.home.markets.title}</h2>
             <Link href={L(routes.markets)} className="mt-6 inline-block link-quiet">{t.home.markets.cta} →</Link>
-            <Photo className="mt-8" ratio="3/2" src="/images/studio/market-stand-books.jpg" alt={t.home.hero.marketAlt} sizes="(min-width:768px) 40vw, 100vw" />
+            <Photo className="mt-8" ratio="3/2" motif="market" cardTone="ochre" seed={9} alt={t.home.hero.marketAlt} />
           </div>
           {nextEvents.length ? (
             <ul className="divide-y divide-kraft border-y border-kraft">
@@ -203,27 +190,14 @@ export default async function HomePage({ params }: Props) {
         <ul className="mt-10 grid grid-cols-3 gap-2 md:grid-cols-6">
           {Array.from({ length: 6 }).map((_, i) => (
             <li key={i}>
-              <Photo ratio="1/1" tone={(["light", "moss", "bark"] as const)[i % 3]} alt={`Instagram ${i + 1}`} placeholderLabel="IG" sizes="16vw" />
+              <a href={business.instagramUrl} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" className="block transition-opacity hover:opacity-85">
+                <Photo ratio="1/1" motif={(["sun", "marbled", "book", "leaves", "cards", "stack"] as Motif[])[i]} cardTone={(["olive", "rust", "indigo", "moss", "ochre", "brown"] as CardTone[])[i]} seed={i + 11} alt="" />
+              </a>
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-xs text-sumi-soft">{t.home.instagram.note}</p>
       </section>
 
-      {/* ───── Newsletter ───── */}
-      <section className="container-page" aria-labelledby="nl-title">
-        <div className="relative overflow-hidden bg-sumi px-6 py-14 text-washi md:px-14 md:py-16">
-          <div aria-hidden="true" className="komorebi-light absolute -inset-10 opacity-20" />
-          <div className="relative grid gap-8 md:grid-cols-2 md:items-center">
-            <div>
-              <p className="eyebrow text-washi/70">{t.home.newsletter.eyebrow}</p>
-              <h2 id="nl-title" className="mt-3 text-3xl md:text-4xl">{t.home.newsletter.title}</h2>
-              <p className="mt-3 text-washi/80">{t.home.newsletter.body}</p>
-            </div>
-            <NewsletterForm locale={locale} location="home" tone="dark" />
-          </div>
-        </div>
-      </section>
     </>
   );
 }

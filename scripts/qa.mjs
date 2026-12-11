@@ -58,22 +58,12 @@ await flow("shop filter + search + sort", async () => {
   await page.check("text=Nur verfügbare anzeigen");
   await page.waitForURL(/available=1/, { timeout: 5000 });
 });
-await flow("add to cart → drawer → checkout disabled → enquiry", async () => {
-  await page.goto(`${BASE}/de/products/lichtung-notizbuch-a5`);
-  await page.click("button:has-text('In den Warenkorb')");
-  await page.waitForSelector("dialog[open] >> text=Zwischensumme");
-  await page.screenshot({ path: `${OUT}/screens/cart-drawer.png` });
-  await page.click("dialog[open] >> text=Zur Kasse");
-  await page.waitForURL(/checkout/);
-  const disabled = await page.locator("aside button[disabled]").count();
-  if (!disabled) throw new Error("checkout button not disabled in demo");
-  if (!(await page.locator("text=noch nicht aktiviert").count())) throw new Error("no demo notice");
-  await page.screenshot({ path: `${OUT}/screens/checkout-demo.png`, fullPage: true });
-  await page.click("text=Auswahl als Anfrage senden");
-  await page.waitForURL(/custom-orders\?from=cart/);
-  if (!(await page.locator("text=Lichtung").count())) throw new Error("cart summary missing in enquiry");
+await flow("offering → enquiry button prefills the form", async () => {
+  await page.goto(`${BASE}/de/products/koptisch-gebundene-buecher`);
+  await page.click("main a:has-text('Anfrage')");
+  await page.waitForURL(/custom-orders\?product=koptisch-gebundene-buecher/);
 });
-await flow("custom order validation + demo submit", async () => {
+await flow("custom order validation + submit (mailto fallback without Web3Forms key)", async () => {
   await page.goto(`${BASE}/de/custom-orders?ref=adventsmarkt-2026`);
   await page.click("button:has-text('Anfrage senden')");
   await page.waitForSelector("[role=alert]");
@@ -83,9 +73,10 @@ await flow("custom order validation + demo submit", async () => {
   await page.fill("#fld-email", "test@example.com");
   await page.check("input[name=privacy]");
   await page.click("button:has-text('Anfrage senden')");
-  await page.waitForSelector("text=Vorschau: Anfrage geprüft");
-  const pre = await page.locator("pre").first().textContent();
-  if (!pre.includes("adventsmarkt-2026")) throw new Error("market source not carried into enquiry");
+  await page.waitForSelector("text=Fast geschafft");
+  const mailto = await page.locator("a:has-text('E-Mail öffnen')").getAttribute("href");
+  if (!mailto.startsWith("mailto:komorebi.papercraft@gmail.com")) throw new Error("wrong mailto: " + mailto.slice(0, 60));
+  if (!decodeURIComponent(mailto).includes("adventsmarkt-2026")) throw new Error("market source not carried into enquiry");
   await page.screenshot({ path: `${OUT}/screens/enquiry-success.png`, fullPage: true });
 });
 await flow("language switch keeps page", async () => {

@@ -5,13 +5,15 @@ import { dictionaries } from "@/i18n";
 import { href, type Locale } from "@/lib/i18n";
 import { routes } from "@/config/navigation";
 import { track } from "@/lib/analytics";
+import { deliver } from "@/lib/forms/deliver";
+import { business } from "@/config/site";
 
 export function ContactForm({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const f = t.contact.form;
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
-  const [done, setDone] = useState<{ demo: boolean; preview?: string } | null>(null);
+  const [done, setDone] = useState<{ mailto?: string } | null>(null);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -29,11 +31,12 @@ export function ContactForm({ locale }: { locale: Locale }) {
     }
     setStatus("sending");
     try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...v, privacy: true, locale }) });
-      const json = await res.json();
-      if (!res.ok || !json.ok) throw new Error();
+      if (v.website) return; // honeypot
+      const text = [`KONTAKT über die Website (${locale.toUpperCase()})`, "", `Name:   ${v.name}`, `E-Mail: ${v.email}`, v.topic ? `Thema:  ${v.topic}` : "", "", v.message].filter((x) => x !== "").join("\n");
+      const out = await deliver({ subject: `Kontakt: ${v.topic || "Nachricht"} – ${v.name}`, text, name: v.name, email: v.email });
       track({ name: "generate_lead", params: { form: "contact" } });
-      setDone({ demo: json.demo, preview: json.preview });
+      if (out.mode === "mailto") window.location.href = out.href;
+      setDone({ mailto: out.mode === "mailto" ? out.href : undefined });
     } catch {
       setStatus("error");
     }
@@ -42,8 +45,13 @@ export function ContactForm({ locale }: { locale: Locale }) {
   if (done) {
     return (
       <div role="status" className="border border-kraft p-6">
-        <p className="font-serif text-2xl">{done.demo ? t.custom.successDemoTitle : f.success}</p>
-        {done.preview ? <pre className="mt-4 whitespace-pre-wrap bg-washi-deep/60 p-4 text-sm">{done.preview}</pre> : null}
+        <p className="font-serif text-2xl">{done.mailto ? t.custom.mailtoTitle : f.success}</p>
+        {done.mailto ? (
+          <>
+            <p className="mt-3 text-sumi-soft">{t.custom.mailtoBody} <a className="underline" href={`mailto:${business.contactEmail}`}>{business.contactEmail}</a>.</p>
+            <a href={done.mailto} className="btn btn-primary mt-5">{t.custom.mailtoButton}</a>
+          </>
+        ) : null}
       </div>
     );
   }
@@ -71,7 +79,7 @@ export function ContactForm({ locale }: { locale: Locale }) {
         {err("privacy")}
       </div>
       <button className="btn btn-primary" disabled={status === "sending"}>{status === "sending" ? t.common.sending : f.submit}</button>
-      {status === "error" ? <p role="alert" className="field-error">{t.common.genericError}</p> : null}
+      {status === "error" ? <p role="alert" className="field-error">{t.custom.sendError} <a className="underline" href={`mailto:${business.contactEmail}`}>{business.contactEmail}</a>.</p> : null}
     </form>
   );
 }

@@ -41,7 +41,7 @@ export default async function MarketsPage({ params }: { params: Promise<{ locale
       <Breadcrumbs label={t.common.breadcrumb} items={[{ name: t.nav.home, href: href(locale, "/") }, { name: t.nav.markets, href: href(locale, routes.markets) }]} />
       <div className="mt-10 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:items-end">
         <SectionHeading as="h1" eyebrow={t.markets.eyebrow} title={t.markets.title}><p>{t.markets.intro}</p></SectionHeading>
-        <Photo ratio="3/2" src="/images/studio/market-stand-books.jpg" alt={t.home.hero.marketAlt} priority sizes="(min-width:1024px) 40vw, 100vw" />
+        <Photo ratio="3/2" motif="market" cardTone="ochre" seed={9} alt={t.home.hero.marketAlt} priority sizes="(min-width:1024px) 40vw, 100vw" />
       </div>
       <section className="mt-16" aria-labelledby="up">
         <h2 id="up" className="text-3xl">{t.markets.upcoming}</h2>

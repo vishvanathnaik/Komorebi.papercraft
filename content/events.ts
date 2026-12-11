@@ -19,23 +19,6 @@ export type MarketEvent = {
 };
 
 export const events: MarketEvent[] = [
-  {
-    id: "sample-spring-market",
-    sample: true,
-    name: { de: "[Beispiel] Frühlingsmarkt für Handgemachtes", en: "[Sample] Spring market for handmade goods" },
-    startDate: "2027-04-17",
-    endDate: "2027-04-18",
-    openingHours: "[Uhrzeit folgt]",
-    venue: "[Veranstaltungsort folgt]",
-    city: "Berlin",
-    note: { de: "Platzhalter – wird durch einen echten Termin ersetzt.", en: "Placeholder – will be replaced with a real date." },
-  },
-  {
-    id: "sample-paper-fair",
-    sample: true,
-    name: { de: "[Beispiel] Papier- & Buchkunstmesse", en: "[Sample] Paper & book arts fair" },
-    startDate: "2027-06-05",
-    venue: "[Veranstaltungsort folgt]",
-    city: "Berlin",
-  },
+  // Add real market dates here, e.g.
+  // { id: "kunstmarkt-2027-04", name: { de: "…", en: "…" }, startDate: "2027-04-17", venue: "…", city: "Berlin" },
 ];

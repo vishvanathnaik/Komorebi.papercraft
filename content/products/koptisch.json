@@ -1,0 +1,108 @@
+{
+  "id": "koptisch",
+  "slug": "koptisch-gebundene-buecher",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": true,
+  "category": "handbound-books",
+  "name": {
+    "de": "Koptisch gebundene Bücher",
+    "en": "Coptic-bound books"
+  },
+  "shortDescription": {
+    "de": "Offener Rücken, sichtbare Kettenstiche – das Buch liegt ganz flach auf.",
+    "en": "Exposed spine, visible chain stitches – the book lies completely flat."
+  },
+  "description": {
+    "de": "Bei der koptischen Bindung bleibt die Heftung sichtbar: Die Lagen werden mit Kettenstichen direkt mit den Deckeln verbunden, ohne Rückenbezug. Dadurch lässt sich das Buch vollständig flach aufschlagen – ideal zum Schreiben, Zeichnen und Malen.\n\nJedes Buch entsteht von Hand und ist ein Einzelstück. Deckel, Faden und Papier stimmen wir gemeinsam ab. Schreib mir, wofür du es brauchst, und ich melde mich mit einem Vorschlag, Preis und Zeitrahmen.",
+    "en": "In Coptic binding the sewing stays visible: the signatures are joined to the boards with chain stitches, with no spine cover. That lets the book open completely flat – ideal for writing, drawing and painting.\n\nEvery book is made by hand and is one of a kind. We choose covers, thread and paper together. Tell me what it's for and I'll get back to you with a suggestion, price and timeframe."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Koptische Bindung (offener Rücken)",
+      "en": "Coptic binding (exposed spine)"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Linoldruck-Illustration: offener Buchrücken mit Kettenstichen",
+        "en": "Linocut illustration: exposed spine with chain stitches"
+      },
+      "placeholderHint": "Rücken mit sichtbarer Heftung, Makro",
+      "motif": "coptic",
+      "tone": "rust"
+    },
+    {
+      "src": null,
+      "alt": {
+        "de": "Linoldruck-Illustration: aufgeschlagenes Buch",
+        "en": "Linocut illustration: open book"
+      },
+      "placeholderHint": "Vollständig flach aufgeschlagen",
+      "motif": "openbook",
+      "tone": "olive"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Koptisch gebundene Bücher – handgebunden in Berlin",
+      "en": "Coptic-bound books – handbound in Berlin"
+    },
+    "description": {
+      "de": "Handgebundene Bücher mit koptischer Bindung und offenem Rücken aus Berlin. Einzelstücke auf Anfrage.",
+      "en": "Hand-bound Coptic books with an exposed spine, made in Berlin. One-of-a-kind, on request."
+    }
+  },
+  "tags": [],
+  "related": [
+    "notizbuecher",
+    "auftragsarbeiten"
+  ],
+  "sortOrder": 10
+}

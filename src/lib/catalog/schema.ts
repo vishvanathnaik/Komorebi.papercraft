@@ -27,6 +27,9 @@ const imageSchema = z.object({
   alt: localized,
   /** Placeholder label shown until a real photo exists */
   placeholderHint: z.string().optional(),
+  /** Linocut illustration shown while src is null */
+  motif: z.enum(["sun", "needle", "signatures", "coptic", "book", "openbook", "marbled", "cards", "press", "leaves", "awl", "stack", "market"]).optional(),
+  tone: z.enum(["olive", "ochre", "rust", "brown", "moss", "indigo", "paper"]).optional(),
 });
 
 const variantSchema = z.object({

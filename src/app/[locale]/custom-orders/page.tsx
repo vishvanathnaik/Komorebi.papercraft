@@ -1,11 +1,9 @@
-import { stock } from "@/config/stock-photos";
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { getDictionary } from "@/i18n";
 import { href, isLocale, type Locale } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
 import { routes } from "@/config/navigation";
-import { emailConfigured } from "@/lib/email";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SectionHeading } from "@/components/SectionHeading";
 import { EnquiryForm } from "@/components/EnquiryForm";
@@ -39,10 +37,9 @@ export default async function CustomOrdersPage({ params }: Props) {
               </li>
             ))}
           </ol>
-          <Photo src={stock("leatherFlatlay")} className="mt-10 hidden lg:block" ratio="3/2" tone="bark" alt={t.categories["custom-creations"].name} hint={locale === "de" ? "Personalisiertes Buch, Detail Prägung/Schrift" : "Personalised book, detail of lettering"} placeholderLabel={t.common.photoPlaceholder} />
+          <Photo motif="sun" cardTone="ochre" seed={31} className="mt-10 hidden lg:block" ratio="3/2" tone="bark" alt={t.categories["custom-creations"].name} hint={locale === "de" ? "Personalisiertes Buch, Detail Prägung/Schrift" : "Personalised book, detail of lettering"} placeholderLabel={t.common.photoPlaceholder} />
         </aside>
         <div>
-          {!emailConfigured() ? <p className="mb-8 border-l-2 border-light bg-light-soft/50 px-4 py-3 text-sm">{t.common.demoFormNote}</p> : null}
           <Suspense>
             <EnquiryForm locale={locale} />
           </Suspense>

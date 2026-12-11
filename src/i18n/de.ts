@@ -11,7 +11,7 @@ const de = {
   },
   nav: {
     skip: "Zum Inhalt springen",
-    shop: "Shop",
+    shop: "Was ich mache",
     collections: "Kollektionen",
     customOrders: "Maßanfertigung",
     story: "Über mich",
@@ -44,7 +44,7 @@ const de = {
     backToShop: "Zurück zum Shop",
     breadcrumb: "Brotkrumennavigation",
     demoBanner:
-      "Vorschau-Version: Die Kasse ist noch nicht aktiviert, es werden keine Zahlungen angenommen. Alle Produkte sind Beispiele.",
+      "Bestellung auf Anfrage: Keine Online-Zahlung – ich melde mich persönlich mit Vorschlag, Preis und Zeitrahmen.",
     vatUnset: "[Hinweis zur Umsatzsteuer folgt – „inkl. MwSt.“ oder „gemäß § 19 UStG keine MwSt.“]",
     vatStandard: "inkl. MwSt.",
     vatKleinunternehmer: "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.",
@@ -119,11 +119,12 @@ const de = {
       title: "Langsam gemachte Bücher.\nFür Geschichten, die bleiben.",
       body:
         "Notizbücher, Journale und Skizzenbücher, Lage für Lage von Hand gebunden. Für die Seiten, die man aufbewahrt.",
-      primary: "Zum Shop",
+      primary: "Was ich mache",
       secondary: "Buch nach Wunsch anfragen",
       imageHint: "Hero: Bücherstapel im Streiflicht, Schatten von Blättern",
       imageAlt: "Ein Stapel handgebundener Bücher mit farbigen Bezugspapieren und Gewebe-Rücken auf dem Werktisch, davor Falzbein und Stahllineal",
       marketAlt: "Handgebundene Bücher mit bunten Einbänden auf einem Marktstand im Freien",
+      cardAlt: "Linoldruck-Karte mit dem Schriftzug KOMOREBI und einer Sonne mit geschnitzten Strahlen – nach der handgedruckten Visitenkarte",
     },
     intro: {
       eyebrow: "Komorebi",
@@ -133,7 +134,18 @@ const de = {
         "So sollen sich auch meine Bücher anfühlen. Nicht laut, nicht perfekt, aber mit Aufmerksamkeit gemacht. Jedes Buch beginnt als Stapel Papier und wird gefalzt, geheftet und eingebunden, bis es in der Hand liegt, als hätte es schon immer dort hingehört.",
       ],
     },
-    featured: { eyebrow: "Aus der Werkstatt", title: "Ausgewählte Bücher", cta: "Alle Bücher ansehen" },
+    featured: { eyebrow: "Aus der Werkstatt", title: "Was ich für dich binden und drucken kann", cta: "Alles ansehen" },
+    process: {
+      eyebrow: "So bestellst du",
+      title: "Ein Buch nach deinen Wünschen, in drei Schritten",
+      steps: [
+        { t: "Du schreibst mir", d: "Über das Anfrageformular, per E-Mail oder als Nachricht auf Instagram. Erzähl mir, wofür das Buch gedacht ist." },
+        { t: "Wir stimmen uns ab", d: "Ich melde mich mit Fragen, einem Vorschlag, Preis und Zeitrahmen. Erst wenn alles passt, lege ich los." },
+        { t: "Ich binde dein Buch", d: "Von Hand, Lage für Lage. Wie es zu dir kommt, besprechen wir gemeinsam." },
+      ],
+      cta: "Anfrage starten",
+      instagram: "Lieber per Instagram schreiben",
+    },
     collections: { eyebrow: "Kollektionen", title: "Wofür soll dein Buch sein?" },
     craft: {
       eyebrow: "Das Handwerk",
@@ -147,7 +159,7 @@ const de = {
       eyebrow: "Hinter den Kulissen",
       title: "Ein Blick auf den Werktisch",
       body:
-        "[PLATZHALTER: Ein, zwei Sätze der Gründerin/des Gründers über die Werkstatt – wo gearbeitet wird, was auf dem Tisch liegt, welches Werkzeug am liebsten benutzt wird.]",
+        "Papierbögen, Faden, Falzbein und Linolplatten – daraus entsteht hier alles.",
       hints: ["Werktisch von oben", "Hände beim Heften", "Papierstapel & Falzbein"],
     },
     sustainability: {
@@ -170,7 +182,7 @@ const de = {
       title: "Aus der Werkstatt, fast jeden Tag",
       body: "Neue Bücher, halbfertige Lagen und Markttage zeige ich zuerst auf Instagram.",
       cta: "@komorebi.papercraft folgen",
-      note: "Platzhalter-Raster. Für echte Beiträge Bilder in /public/images/instagram ablegen (keine automatische Einbindung, damit ohne Einwilligung keine Daten an Instagram fließen).",
+      note: "",
     },
     newsletter: {
       eyebrow: "Post aus der Werkstatt",
@@ -182,7 +194,7 @@ const de = {
     seoTitle: "Shop – handgebundene Notizbücher, Journale & Skizzenbücher",
     seoDescription: "Alle handgemachten Bücher und Papierarbeiten von Komorebi Papercraft. Filtern nach Kollektion, Verfügbarkeit und Preis.",
     eyebrow: "Shop",
-    title: "Alle Bücher",
+    title: "Was ich mache",
     intro: "Jedes Buch ist von Hand gemacht. Kleine Unterschiede in Papier, Faden und Einband gehören dazu.",
     filterLabel: "Kollektion",
     all: "Alle",
@@ -221,7 +233,7 @@ const de = {
     availability: "Verfügbarkeit",
     customisable: "Personalisierbar",
     shipping: "Versand",
-    shippingText: "Versandkosten und Lieferzeiten findest du auf der Versandseite.",
+    shippingText: "Abholung oder Versand besprechen wir bei deiner Anfrage.",
     handmadeNote: "Von Hand gefertigt. Kleine Abweichungen in Farbe und Struktur sind Teil des Materials und kein Mangel.",
     related: "Passt dazu",
     yes: "Ja",
@@ -266,7 +278,7 @@ const de = {
     howTitle: "So läuft es ab",
     how: [
       { t: "Anfrage", d: "Du beschreibst deine Idee. Unverbindlich, ohne Kosten." },
-      { t: "Gespräch", d: "Ich melde mich mit Fragen, Vorschlägen und einem Angebot. [Antwortzeit wird von der Gründerin/dem Gründer festgelegt]" },
+      { t: "Gespräch", d: "Ich melde mich mit Fragen, Vorschlägen und einem Angebot." },
       { t: "Entwurf", d: "Papier, Einband und Details werden abgestimmt, bevor ich anfange." },
       { t: "Fertigung", d: "Dein Buch entsteht von Hand. Danach geht es in den Versand oder zur Abholung." },
     ],
@@ -323,6 +335,11 @@ const de = {
     successTitle: "Danke – deine Anfrage ist angekommen.",
     successBody: "Ich lese jede Anfrage persönlich und melde mich bei dir. Deine Referenz:",
     successDemoTitle: "Vorschau: Anfrage geprüft, aber nicht versendet",
+    mailtoTitle: "Fast geschafft – bitte schick die E-Mail ab.",
+    mailtoBody: "Dein E-Mail-Programm öffnet sich mit deiner fertigen Anfrage. Falls nicht, klick auf den Button oder schreib direkt an",
+    mailtoButton: "E-Mail öffnen",
+    sendError: "Das hat leider nicht geklappt. Schreib mir bitte direkt an",
+    referencesNote: "Bilder, Skizzen oder Inspiration kannst du mir nach meiner Antwort einfach per E-Mail schicken.",
     successDemoBody:
       "Im Vorschau-Modus wird nichts verschickt. So würde die Anfrage bei Komorebi Papercraft ankommen:",
     errors: {
@@ -343,11 +360,10 @@ const de = {
       "Komorebi Papercraft ist eine kleine Buchbinderei in Berlin. Hier entstehen Notizbücher, Journale und Skizzenbücher, die man nicht nur benutzt, sondern behält.",
     founderTitle: "Die Person hinter den Büchern",
     founderPlaceholder:
-      "[PLATZHALTER – von der Gründerin/dem Gründer zu schreiben: Wer bist du? Wie bist du zum Buchbinden gekommen? Was war das erste Buch, das du gebunden hast? Was bedeutet dir das Handwerk?]",
+      "Ich binde Bücher von Hand – am liebsten koptisch, mit offenem Rücken und sichtbaren Kettenstichen. Die Einbände beziehe ich mit Marmorpapier, selbst bemalten Papieren und Buchleinen in kräftigen Farben. Daneben schneide und drucke ich Linolschnitte, wie die Sonne auf meinen Visitenkarten. Und wenn du eine eigene Idee hast: Individuelle Auftragsarbeiten sind willkommen.",
     whyTitle: "Warum von Hand?",
     whyBody: [
       "Ein Buch von Hand zu binden dauert länger als nötig – zumindest, wenn man nur auf die Uhr schaut. Aber in dieser Zeit entscheidet man vieles bewusst: welches Papier, welcher Faden, wie fest die Heftung sein soll.",
-      "[PLATZHALTER: Persönliche Motivation der Gründerin/des Gründers in eigenen Worten.]",
     ],
     historyTitle: "Ein altes Handwerk",
     historyBody: [
@@ -396,15 +412,15 @@ const de = {
     eyebrow: "Materialien",
     title: "Ehrlich über Materialien",
     lead:
-      "Ich möchte offen sagen, woraus meine Bücher bestehen. Deshalb steht hier nur, was die Werkstatt belegen kann. Alles andere bleibt Platzhalter, bis es geprüft ist.",
+      "Ich möchte offen sagen, woraus meine Bücher bestehen. Deshalb steht hier nur, was ich belegen kann – und alles Weitere beantworte ich dir gern persönlich.",
     principleTitle: "Mein Grundsatz",
     principle:
       "Keine allgemeinen Umweltversprechen wie „nachhaltig“ oder „umweltfreundlich“ ohne konkreten Nachweis. Wenn ich etwas über ein Material sage, nenne ich die Quelle oder das Zertifikat.",
     blocks: [
-      { t: "Papier", d: "[PLATZHALTER: Welche Papiere werden verwendet? Hersteller, Bezugsquelle, ggf. Zertifikat (z. B. FSC®-Lizenznummer des Lieferanten) – nur mit Nachweis.]" },
-      { t: "Einband & Faden", d: "[PLATZHALTER: Einbandmaterialien (Pappe, Bezugspapier, Stoff) und Faden. Herkunft nur angeben, wenn bekannt und belegbar.]" },
-      { t: "Klebstoffe", d: "[PLATZHALTER: Welche Klebstoffe kommen zum Einsatz? Nur konkrete Produktangaben, keine pauschalen Aussagen.]" },
-      { t: "Verpackung & Versand", d: "[PLATZHALTER: Wie wird verpackt? Hinweis: Versandverpackungen unterliegen der Verpackungs-Registrierung (LUCID). Details in der Rechts-Checkliste.]" },
+      { t: "Einbände", d: "Marmorpapier, bemalte Papiere und Buchleinen in vielen Farben – von Marineblau über Flaschengrün bis Orange und Bordeaux." },
+      { t: "Faden & Bindung", d: "Bei der koptischen Bindung bleibt der Faden sichtbar und wird Teil der Gestaltung. Die Fadenfarbe wählen wir gemeinsam." },
+      { t: "Papier", d: "Welches Papier in dein Buch kommt, hängt davon ab, wofür du es nutzt. Ich nenne dir das Papier in meinem Vorschlag." },
+      { t: "Fragen?", d: "Du willst genau wissen, woraus etwas besteht? Frag mich bei deiner Anfrage – ich antworte nur mit dem, was ich sicher weiß." },
     ],
     wasteTitle: "Weniger Verschnitt, bewusst produziert",
     wasteConfirmed: false,
@@ -446,7 +462,7 @@ const de = {
     hello: "Schön, dass du vorbeigeschaut hast.",
     sub: "Hier findest du alles vom Stand – auch für später.",
     links: {
-      shop: { t: "Bücher ansehen", d: "Den ganzen Katalog durchblättern" },
+      shop: { t: "Was ich mache", d: "Bücher, Auftragsarbeiten und Linoldrucke" },
       custom: { t: "Buch nach Wunsch", d: "Idee unverbindlich schicken" },
       instagram: { t: "Auf Instagram folgen", d: "@komorebi.papercraft" },
       newsletter: { t: "Post aus der Werkstatt", d: "Neue Bücher & Termine per E-Mail" },
@@ -470,7 +486,7 @@ const de = {
     emailLabel: "E-Mail",
     instagramLabel: "Instagram",
     locationLabel: "Werkstatt",
-    location: "Berlin (Abholung/Besuch nur nach Absprache – [von Gründerin/Gründer zu bestätigen])",
+    location: "Berlin",
     form: {
       name: "Name",
       email: "E-Mail",
@@ -492,7 +508,7 @@ const de = {
         items: [
           { q: "Warum sieht kein Buch genau gleich aus?", a: "Jedes Buch wird von Hand gefertigt. Kleine Unterschiede in Papierstruktur, Fadenfarbe oder Einband entstehen dabei zwangsläufig. Ich sehe das nicht als Fehler, sondern als Spur der Hand." },
           { q: "Liegen die Bücher flach auf?", a: "Viele fadengeheftete Bücher lassen sich sehr weit oder ganz flach öffnen. Ob das für ein bestimmtes Buch gilt, steht in der Produktbeschreibung." },
-          { q: "Mit welchen Stiften kann ich schreiben oder zeichnen?", a: "Das hängt vom Papier ab. Bei jedem Produkt nenne ich Papier und Grammatur. [Gründerin/Gründer: Empfehlungen nur für getestete Kombinationen ergänzen.]" },
+          { q: "Mit welchen Stiften kann ich schreiben oder zeichnen?", a: "Das hängt vom Papier ab. Sag mir in der Anfrage, womit du arbeitest, dann wähle ich ein passendes Papier." },
           { q: "Wie pflege ich mein Buch?", a: "Trocken lagern, nicht in direkter Sonne liegen lassen (manche Papiere und Stoffe bleichen aus) und nicht zu fest in volle Taschen pressen. Mehr braucht ein gutes Buch nicht." },
         ],
       },
@@ -500,7 +516,7 @@ const de = {
         t: "Maßanfertigung",
         items: [
           { q: "Was kostet ein Buch nach Wunsch?", a: "Das hängt von Format, Umfang, Material und Personalisierung ab. Nach deiner Anfrage bekommst du ein unverbindliches Angebot." },
-          { q: "Wie lange dauert eine Maßanfertigung?", a: "[PLATZHALTER: typische Fertigungszeit, z. B. in Wochen – von der Gründerin/dem Gründer festzulegen.] Wenn du einen festen Termin hast, nenn ihn bitte gleich in der Anfrage." },
+          { q: "Wie lange dauert eine Maßanfertigung?", a: "Das hängt vom Projekt ab – ich nenne dir in meiner Antwort einen Zeitrahmen. Wenn du einen festen Termin hast, nenn ihn bitte gleich in der Anfrage." },
           { q: "Kann ich ein maßgefertigtes Buch zurückgeben?", a: "Bei Waren, die nach deinen persönlichen Wünschen angefertigt werden, kann das Widerrufsrecht gesetzlich ausgeschlossen sein. Darauf weise ich im Angebot klar hin, bevor du verbindlich bestellst." },
         ],
       },
@@ -508,8 +524,8 @@ const de = {
         t: "Bestellung & Versand",
         items: [
           { q: "Kann ich online bezahlen?", a: "Noch nicht. Die Online-Kasse wird gerade vorbereitet. Bis dahin kannst du Bücher per Anfrage reservieren oder mich auf einem Markt besuchen." },
-          { q: "Wohin verschickst du?", a: "[PLATZHALTER: Versandländer und -kosten – von der Gründerin/dem Gründer festzulegen.]" },
-          { q: "Kann ich in Berlin abholen?", a: "[PLATZHALTER: Abholung ja/nein und wo – nur nach Bestätigung angeben.]" },
+          { q: "Wohin verschickst du?", a: "Versand und Kosten besprechen wir bei deiner Anfrage." },
+          { q: "Kann ich in Berlin abholen?", a: "Schreib mir, wo du bist – dann finden wir gemeinsam den besten Weg." },
         ],
       },
     ],
@@ -567,7 +583,7 @@ const de = {
     success:
       "Dein Widerruf ist eingegangen. Eine Eingangsbestätigung mit Inhalt, Datum und Uhrzeit wurde an deine E-Mail-Adresse gesendet.",
   },
-  notFound: { title: "Diese Seite gibt es nicht (mehr).", body: "Vielleicht wurde sie verschoben. Hier geht es weiter:", home: "Zur Startseite", shop: "Zum Shop" },
+  notFound: { title: "Diese Seite gibt es nicht (mehr).", body: "Vielleicht wurde sie verschoben. Hier geht es weiter:", home: "Zur Startseite", shop: "Was ich mache" },
 };
 
 export default de;

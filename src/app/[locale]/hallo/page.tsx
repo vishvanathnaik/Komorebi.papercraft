@@ -6,7 +6,6 @@ import { routes } from "@/config/navigation";
 import { business } from "@/config/site";
 import { staticPageMeta } from "@/lib/page-meta";
 import { LogoMark } from "@/components/Logo";
-import { NewsletterForm } from "@/components/NewsletterForm";
 import { QrLandingTracker } from "@/components/QrLandingTracker";
 import { upcomingEvents } from "@/lib/events";
 import { formatDate } from "@/lib/i18n";
@@ -38,11 +37,6 @@ export default async function QrLanding({ params }: { params: Promise<{ locale: 
         ))}
       </ul>
       {next ? <p className="mt-6 text-center text-sm text-sumi-soft">{t.markets.upcoming}: {next.name[locale]}, {formatDate(next.startDate, locale)}</p> : null}
-      <section className="mt-10 border-t border-kraft pt-8" aria-labelledby="qr-nl">
-        <h2 id="qr-nl" className="font-serif text-2xl">{t.qr.links.newsletter.t}</h2>
-        <p className="mb-4 text-sm text-sumi-soft">{t.qr.links.newsletter.d}</p>
-        <NewsletterForm locale={locale} location="qr" />
-      </section>
     </div>
   );
 }

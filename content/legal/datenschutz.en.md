@@ -18,7 +18,7 @@ To protect against spam, the IP address is briefly counted in the server's memor
 
 ## 4. Contact form and custom-order enquiries
 
-When you write to us via a form, we process your details (name, e-mail, phone if given, content of the enquiry, reference images if uploaded) to answer and, where relevant, prepare a quote. Legal basis: Art. 6(1)(b) GDPR (pre-contractual measures) or (f) (general enquiries). Delivery is by e-mail via [e-mail service, e.g. Resend – add provider, location and transfer mechanism]. [Add deletion period, e.g. 6 months after the enquiry is closed unless statutory retention applies.]
+When you write to us via a form, we process your details (name, e-mail, phone if given, content of the enquiry) to answer and, where relevant, prepare a quote. Legal basis: Art. 6(1)(b) GDPR (pre-contractual measures) or (f) (general enquiries). Form data is forwarded to our mailbox by the Web3Forms service [add and verify Web3Forms provider, location and transfer mechanism]; if no service is configured, your own e-mail app opens instead. [Add deletion period, e.g. 6 months after the enquiry is closed unless statutory retention applies.]
 
 ## 5. Newsletter
 

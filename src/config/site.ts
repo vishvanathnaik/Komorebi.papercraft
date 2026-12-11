@@ -14,6 +14,8 @@ export const business = {
   brandName: "Komorebi Papercraft",
   instagramHandle: "komorebi.papercraft",
   instagramUrl: "https://www.instagram.com/komorebi.papercraft/",
+  /** Public business e-mail (confirmed by Vizz, 11 Dec 2026). Enquiries go here. */
+  contactEmail: "komorebi.papercraft@gmail.com",
   city: "Berlin",
   country: "DE",
 
@@ -23,7 +25,7 @@ export const business = {
     legalForm: null as string | null,            // e.g. "Einzelunternehmen" — confirm with Steuerberater
     streetAddress: null as string | null,        // ladungsfähige Anschrift (no P.O. box)
     postalCode: null as string | null,
-    email: null as string | null,
+    email: "komorebi.papercraft@gmail.com" as string | null,
     phone: null as string | null,                // optional, but fast contact must be possible
     vatId: null as string | null,                // USt-IdNr., only if one exists
     tradeRegister: null as string | null,        // only if registered

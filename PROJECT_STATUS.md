@@ -45,3 +45,11 @@ A complete, working preview of the Komorebi Papercraft website (German + English
 - Rate limiting is per server instance (fine for low traffic).
 - Product URLs are the same in both languages (German slugs).
 - Lighthouse was not run in this environment; performance was designed for (static pages, self-hosted fonts, no third-party JS). Run Lighthouse after deployment (see launch checklist).
+
+## Update 11 Dec 2026 — linocut redesign, enquiry-first
+
+- Only real brand asset in use: the hand-carved KOM◯REBI linocut business card. The site's visuals are linocut-style SVG illustrations (`src/components/Linocut.tsx`); founder photos were removed. Stock photos (Unsplash) remain only on Journal articles.
+- The 9 sample products were replaced by 5 offerings ("Was ich mache"): Coptic-bound books, notebooks & journals, sketchbooks, commissions, linocut cards & prints. All "Preis auf Anfrage", purchase by enquiry. Founder should confirm this list.
+- Forms deliver for real: with `NEXT_PUBLIC_WEB3FORMS_KEY` set they post to Web3Forms; without it they open a prefilled e-mail to komorebi.papercraft@gmail.com. No uploads (Web3Forms free plan); customers send pictures by e-mail.
+- Cart, checkout and newsletter are hidden while nothing is sold directly. Sample market dates removed.
+- Still required before promoting the site: real Impressum/Datenschutz data (owner name, address), Web3Forms entry in the privacy policy reviewed.

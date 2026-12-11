@@ -93,6 +93,8 @@ export default async function ProductPage({ params }: Props) {
     [t.product.productionTime, val(p.productionTime[locale])],
     [t.product.customisable, p.customisable ? <>{t.product.yes}{p.customisationNote[locale] ? ` – ${p.customisationNote[locale]}` : ""}</> : "–"],
   ];
+  // Only show details the founder has actually confirmed — no "to be confirmed" rows
+  const shownSpecs = specs.filter(([, v]) => v !== tbc && v !== "–");
 
   return (
     <div className="container-page py-10 md:py-14">
@@ -105,7 +107,7 @@ export default async function ProductPage({ params }: Props) {
 
       <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16">
         <ProductGallery
-          images={p.images.map((i) => ({ src: i.src, alt: i.alt[locale], hint: i.placeholderHint }))}
+          images={p.images.map((i) => ({ src: i.src, alt: i.alt[locale], hint: i.placeholderHint, motif: i.motif, tone: i.tone }))}
           label={t.product.gallery}
           showLabel={p.images.map((_, i) => t.product.showImage(i + 1))}
           placeholderLabel={t.common.photoPlaceholder}
@@ -139,15 +141,17 @@ export default async function ProductPage({ params }: Props) {
             {p.description[locale].split(/\n\n+/).map((para, i) => <p key={i}><WithPlaceholders text={para} /></p>)}
           </div>
 
+          {shownSpecs.length ? (<>
           <h2 className="mt-10 font-serif text-2xl">{t.product.details}</h2>
           <dl className="mt-4 divide-y divide-kraft border-y border-kraft text-[0.97rem]">
-            {specs.map(([k, v]) => (
+            {shownSpecs.map(([k, v]) => (
               <div key={k} className="grid grid-cols-[10rem_1fr] gap-4 py-3">
                 <dt className="text-sumi-soft">{k}</dt>
                 <dd>{v}</dd>
               </div>
             ))}
           </dl>
+          </>) : null}
 
           <div className="mt-8 grid gap-4 text-sm text-sumi-soft">
             <p><strong className="font-medium text-sumi">{t.product.shipping}:</strong> {t.product.shippingText}{" "}<Link className="underline" href={href(locale, routes.shipping)}>{t.common.shippingLink}</Link></p>

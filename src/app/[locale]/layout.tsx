@@ -5,6 +5,7 @@ import "../globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { DemoBanner } from "@/components/DemoBanner";
+import { LinocutDefs } from "@/components/Linocut";
 import { CartDrawer } from "@/components/CartDrawer";
 import { ConsentManager } from "@/components/ConsentManager";
 import { JsonLd } from "@/components/JsonLd";
@@ -47,6 +48,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   return (
     <html lang={htmlLang[locale]} className={`${serif.variable} ${sans.variable}`}>
       <body className="min-h-dvh antialiased">
+        <LinocutDefs />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:bg-sumi focus:px-4 focus:py-2 focus:text-washi">
           {t.nav.skip}
         </a>

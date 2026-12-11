@@ -7,7 +7,9 @@ import { formatPrice, href, type Locale } from "@/lib/i18n";
 import { routes } from "@/config/navigation";
 import { useCart } from "@/lib/commerce/cart";
 import { track } from "@/lib/analytics";
-import { BOOK_TYPES, PAPER_TYPES, BUDGETS, ALLOWED_TYPES, MAX_FILES, MAX_FILE_BYTES } from "@/lib/forms/enquiry";
+import { BOOK_TYPES, PAPER_TYPES, BUDGETS, enquirySchema, formatEnquiryEmail, makeClientReference } from "@/lib/forms/enquiry";
+import { deliver } from "@/lib/forms/deliver";
+import { business } from "@/config/site";
 
 type Errors = Partial<Record<string, string>>;
 
@@ -23,7 +25,7 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
   const summaryRef = useRef<HTMLDivElement>(null);
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
-  const [result, setResult] = useState<{ reference: string; demo: boolean; preview?: string } | null>(null);
+  const [result, setResult] = useState<{ reference: string; mailto?: string } | null>(null);
 
   const cartSummary = useMemo(
     () =>
@@ -43,8 +45,6 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
     const q = Number(fd.get("quantity"));
     if (!Number.isInteger(q) || q < 1 || q > 500) e.quantity = t.custom.errors.quantity;
     if (!fd.get("privacy")) e.privacy = t.custom.errors.privacy;
-    const files = fd.getAll("references").filter((x): x is File => x instanceof File && x.size > 0);
-    if (files.length > MAX_FILES || files.some((x) => !ALLOWED_TYPES.includes(x.type) || x.size > MAX_FILE_BYTES)) e.references = t.custom.errors.file;
     return e;
   }
 
@@ -59,14 +59,26 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
     }
     setStatus("sending");
     try {
-      const res = await fetch("/api/enquiry", { method: "POST", body: fd });
-      const json = await res.json();
-      if (!res.ok || !json.ok) {
-        if (json.fields) setErrors(Object.fromEntries(json.fields.map((k: string) => [k, k === "references" ? t.custom.errors.file : t.custom.errors.required])));
-        throw new Error(json.error);
+      const data: Record<string, string> = {};
+      fd.forEach((v, k) => { if (typeof v === "string") data[k] = v; });
+      const parsed = enquirySchema.safeParse(data);
+      if (!parsed.success) {
+        setErrors(Object.fromEntries(parsed.error.issues.map((i) => [String(i.path[0]), t.custom.errors.required])));
+        setStatus("idle");
+        requestAnimationFrame(() => summaryRef.current?.focus());
+        return;
       }
+      const reference = makeClientReference();
+      const text = formatEnquiryEmail(parsed.data, reference, []);
+      const out = await deliver({
+        subject: `Anfrage ${reference}: ${parsed.data.bookType} – ${parsed.data.name}`,
+        text,
+        name: parsed.data.name,
+        email: parsed.data.email,
+      });
       track({ name: "generate_lead", params: { form: fromCart ? "cart_enquiry" : "custom_order", source: source || undefined } });
-      setResult({ reference: json.reference, demo: json.demo, preview: json.preview });
+      if (out.mode === "mailto") window.location.href = out.href;
+      setResult({ reference, mailto: out.mode === "mailto" ? out.href : undefined });
       setStatus("idle");
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch {
@@ -77,14 +89,16 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
   if (result) {
     return (
       <div role="status" className="border border-kraft bg-washi-deep/50 p-6 md:p-10">
-        <h2 className="font-serif text-3xl">{result.demo ? t.custom.successDemoTitle : t.custom.successTitle}</h2>
-        <p className="mt-3 text-sumi-soft">
-          {result.demo ? t.custom.successDemoBody : <>{t.custom.successBody} <strong className="text-sumi">{result.reference}</strong></>}
-        </p>
-        {result.demo && result.preview ? (
-          <pre className="mt-6 max-h-[28rem] overflow-auto whitespace-pre-wrap bg-washi p-4 text-[0.82rem] leading-relaxed">{result.preview}</pre>
-        ) : null}
-        <Link href={href(locale, routes.shop)} className="btn btn-outline mt-8">{t.cart.continue}</Link>
+        <h2 className="font-serif text-3xl">{result.mailto ? t.custom.mailtoTitle : t.custom.successTitle}</h2>
+        {result.mailto ? (
+          <>
+            <p className="mt-3 text-sumi-soft">{t.custom.mailtoBody} <a className="underline" href={`mailto:${business.contactEmail}`}>{business.contactEmail}</a>.</p>
+            <a href={result.mailto} className="btn btn-primary mt-6">{t.custom.mailtoButton}</a>
+          </>
+        ) : (
+          <p className="mt-3 text-sumi-soft">{t.custom.successBody} <strong className="text-sumi">{result.reference}</strong></p>
+        )}
+        <div><Link href={href(locale, routes.shop)} className="btn btn-outline mt-8">{t.cart.continue}</Link></div>
       </div>
     );
   }
@@ -99,7 +113,7 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
   const errorCount = Object.keys(errors).length;
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate encType="multipart/form-data" className="space-y-12">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="space-y-12">
       <input type="hidden" name="locale" value={locale} />
       <input type="hidden" name="kind" value={fromCart ? "cart_enquiry" : "custom_order"} />
       <input type="hidden" name="product" value={productName || productSlug} />
@@ -195,12 +209,7 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
           <input id="fld-personalisation" name="personalisation" className="field" {...aria("personalisation", true)} />
           <p id="hint-personalisation" className="field-hint">{f.personalisationHint}</p>
         </div>
-        <div>
-          <label htmlFor="fld-references" className="field-label">{f.references}{opt}</label>
-          <input id="fld-references" name="references" type="file" multiple accept={ALLOWED_TYPES.join(",")} className="field file:mr-4 file:border-0 file:bg-washi-deep file:px-3 file:py-1" {...aria("references", true)} />
-          <p id="hint-references" className="field-hint">{f.referencesHint}</p>
-          {err("references")}
-        </div>
+        <p className="field-hint">{t.custom.referencesNote}</p>
         <div>
           <label htmlFor="fld-message" className="field-label">{f.message}{opt}</label>
           <textarea id="fld-message" name="message" rows={4} className="field" />
@@ -256,7 +265,7 @@ export function EnquiryForm({ locale, productName }: { locale: Locale; productNa
         </button>
         <span className="text-sm text-sumi-soft"><span aria-hidden="true" className="text-thread">*</span> {t.common.required}</span>
       </div>
-      {status === "error" ? <p role="alert" className="field-error">{t.common.genericError}</p> : null}
+      {status === "error" ? <p role="alert" className="field-error">{t.custom.sendError} <a className="underline" href={`mailto:${business.contactEmail}`}>{business.contactEmail}</a>.</p> : null}
     </form>
   );
 }

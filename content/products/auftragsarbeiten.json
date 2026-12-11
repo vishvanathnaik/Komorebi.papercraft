@@ -1,0 +1,98 @@
+{
+  "id": "auftragsarbeiten",
+  "slug": "auftragsarbeiten",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": true,
+  "category": "custom-creations",
+  "name": {
+    "de": "Auftragsarbeiten",
+    "en": "Commissions"
+  },
+  "shortDescription": {
+    "de": "Deine Idee, mein Erschaffen: Gästebücher, Alben, Geschenke – ein Buch, das es nur einmal gibt.",
+    "en": "Your idea, my making: guest books, albums, gifts – a book that exists only once."
+  },
+  "description": {
+    "de": "Individuelle Auftragsarbeiten sind willkommen! Ob Gästebuch für eine Hochzeit, Album für ein besonderes Jahr oder ein Geschenk mit Namen auf dem Einband – erzähl mir von deiner Idee.\n\nIch melde mich mit Fragen, einem Vorschlag, Preis und Zeitrahmen. Die Anfrage ist unverbindlich.",
+    "en": "Custom commissions are welcome! A guest book for a wedding, an album for a special year or a gift with a name on the cover – tell me about your idea.\n\nI'll get back to you with questions, a suggestion, price and timeframe. Asking is free and non-binding."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Format, Papier, Einband und Personalisierung nach Absprache",
+    "en": "Format, paper, cover and personalisation by arrangement"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Linoldruck-Illustration: Sonnenring wie auf der Komorebi-Visitenkarte",
+        "en": "Linocut illustration: sun ring as on the Komorebi business card"
+      },
+      "placeholderHint": "Personalisiertes Buch, Detail",
+      "motif": "sun",
+      "tone": "ochre"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Buchbinderei-Auftragsarbeiten in Berlin – Gästebuch, Album, Geschenk",
+      "en": "Bookbinding commissions in Berlin – guest book, album, gift"
+    },
+    "description": {
+      "de": "Handgebundene Bücher nach deiner Idee: Gästebücher, Alben, personalisierte Geschenke. Unverbindlich anfragen.",
+      "en": "Hand-bound books made to your idea: guest books, albums, personalised gifts. Ask without obligation."
+    }
+  },
+  "tags": [],
+  "related": [
+    "koptisch",
+    "notizbuecher"
+  ],
+  "sortOrder": 5
+}
