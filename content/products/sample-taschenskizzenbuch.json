@@ -1,0 +1,93 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": false,
+  "purchaseMode": "cart",
+  "customisable": false,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "tags": [],
+  "related": [],
+  "sortOrder": 40,
+  "id": "sample-taschenskizzenbuch",
+  "slug": "taschen-skizzenbuch",
+  "category": "sketchbooks",
+  "name": {
+    "de": "Unterwegs — Taschenskizzenbuch",
+    "en": "Unterwegs — Pocket Sketchbook"
+  },
+  "shortDescription": {
+    "de": "Klein genug für die Jackentasche, für Skizzen zwischendurch.",
+    "en": "Small enough for a coat pocket, for sketches in between."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Ein kleines Skizzenbuch für unterwegs. Maße, Papier und Einband ergänzt die Gründerin/der Gründer.",
+    "en": "[SAMPLE TEXT] A small sketchbook for being out and about. The founder adds dimensions, paper and cover."
+  },
+  "variants": [
+    {
+      "id": "standard",
+      "label": {
+        "de": "Standard",
+        "en": "Standard"
+      },
+      "priceCents": 1800,
+      "stock": "sold_out",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": "A6",
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Kleines Skizzenbuch in einer Hand",
+        "en": "Small sketchbook held in a hand"
+      },
+      "placeholderHint": "In der Hand, draußen"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Unterwegs – Taschenskizzenbuch A6, handgebunden",
+      "en": "Unterwegs – handbound A6 pocket sketchbook"
+    },
+    "description": {
+      "de": "Kleines, handgebundenes Skizzenbuch für unterwegs. Beispielprodukt.",
+      "en": "Small handbound sketchbook for travel. Sample product."
+    }
+  }
+}

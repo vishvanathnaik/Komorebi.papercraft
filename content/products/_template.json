@@ -1,0 +1,41 @@
+{
+  "id": "kp-001-notizbuch-name",
+  "slug": "notizbuch-name-a5",
+  "active": false,
+  "sample": false,
+  "verified": false,
+  "featured": false,
+  "category": "notebooks-journals",
+  "name": { "de": "Name des Buchs", "en": "Name of the book" },
+  "shortDescription": { "de": "Ein Satz, der das Buch beschreibt.", "en": "One sentence describing the book." },
+  "description": { "de": "Ausführliche Beschreibung. Absätze mit einer Leerzeile trennen.", "en": "Full description. Separate paragraphs with a blank line." },
+  "purchaseMode": "cart",
+  "variants": [
+    { "id": "standard", "label": { "de": "Standard", "en": "Standard" }, "priceCents": null, "stock": "in_stock", "shopifyVariantId": null }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": { "de": null, "en": null },
+    "paperWeightGsm": null,
+    "binding": { "de": null, "en": null },
+    "cover": { "de": null, "en": null },
+    "colours": { "de": null, "en": null },
+    "materials": { "de": null, "en": null }
+  },
+  "productionTime": { "de": null, "en": null },
+  "customisable": false,
+  "customisationNote": { "de": null, "en": null },
+  "images": [
+    { "src": null, "alt": { "de": "Was ist auf dem Foto zu sehen?", "en": "What does the photo show?" }, "placeholderHint": "Cover, frontal" }
+  ],
+  "seo": {
+    "title": { "de": "Name – handgebundenes Notizbuch A5", "en": "Name – handbound A5 notebook" },
+    "description": { "de": "Max. ca. 155 Zeichen: was, für wen, was besonders ist.", "en": "Max approx. 155 characters: what, for whom, what is special." }
+  },
+  "tags": [],
+  "related": [],
+  "sortOrder": 100
+}

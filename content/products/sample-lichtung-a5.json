@@ -1,0 +1,126 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": true,
+  "purchaseMode": "cart",
+  "customisable": false,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "tags": [
+    "notizbuch",
+    "a5",
+    "alltag"
+  ],
+  "related": [
+    "sample-morgenseiten-journal",
+    "sample-skizzenbuch-quer"
+  ],
+  "sortOrder": 10,
+  "id": "sample-lichtung-a5",
+  "slug": "lichtung-notizbuch-a5",
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Lichtung — Notizbuch A5",
+    "en": "Lichtung — A5 Notebook"
+  },
+  "shortDescription": {
+    "de": "Ein ruhiges Notizbuch für jeden Tag, offen liegend dank Fadenheftung.",
+    "en": "A quiet everyday notebook that lies flat thanks to its sewn binding."
+  },
+  "description": {
+    "de": "Lichtung ist ein Notizbuch für die Seiten, die man öfter aufschlägt als gedacht: Einkaufslisten neben Gedanken, Skizzen neben Terminen. Die Lagen sind von Hand geheftet, sodass das Buch flach aufliegt und sich bis in den Falz beschreiben lässt.\n\n[BEISPIELTEXT – Gründerin/Gründer ersetzt Beschreibung, Papier, Einband und Maße durch die tatsächlichen Angaben.]",
+    "en": "Lichtung is a notebook for the pages you open more often than you expect: shopping lists beside thoughts, sketches beside appointments. The signatures are sewn by hand, so the book lies flat and you can write right into the gutter.\n\n[SAMPLE TEXT – the founder replaces description, paper, cover and dimensions with the actual details.]"
+  },
+  "variants": [
+    {
+      "id": "blanko",
+      "label": {
+        "de": "Blanko",
+        "en": "Plain"
+      },
+      "priceCents": 2800,
+      "stock": "in_stock",
+      "shopifyVariantId": null
+    },
+    {
+      "id": "punktraster",
+      "label": {
+        "de": "Punktraster",
+        "en": "Dot grid"
+      },
+      "priceCents": 2800,
+      "stock": "low_stock",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": 148,
+    "heightMm": 210,
+    "formatLabel": "A5",
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Fadenheftung (Methode wird bestätigt)",
+      "en": "Sewn binding (method to be confirmed)"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Sofort lieferbar (Beispiel)",
+    "en": "Ready to ship (sample)"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Notizbuch Lichtung, Vorderseite",
+        "en": "Lichtung notebook, front cover"
+      },
+      "placeholderHint": "Cover, frontal, auf Leinen"
+    },
+    {
+      "src": null,
+      "alt": {
+        "de": "Notizbuch Lichtung aufgeschlagen, liegt flach",
+        "en": "Lichtung notebook open, lying flat"
+      },
+      "placeholderHint": "Aufgeschlagen, flach liegend"
+    },
+    {
+      "src": null,
+      "alt": {
+        "de": "Detail der Fadenheftung am Buchrücken",
+        "en": "Detail of the sewn spine"
+      },
+      "placeholderHint": "Detail Rücken & Heftung"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Lichtung – handgebundenes Notizbuch A5",
+      "en": "Lichtung – handbound A5 notebook"
+    },
+    "description": {
+      "de": "Handgebundenes A5-Notizbuch aus Berlin mit Fadenheftung, liegt flach auf. Beispielprodukt.",
+      "en": "Handbound A5 notebook from Berlin with sewn binding that lies flat. Sample product."
+    }
+  }
+}

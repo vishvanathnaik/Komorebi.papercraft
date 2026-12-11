@@ -1,0 +1,30 @@
+import type { CategoryId } from "@/lib/catalog/schema";
+
+/** Internal paths (without locale prefix). Shared across languages for maintainability. */
+export const routes = {
+  home: "/",
+  shop: "/shop",
+  category: (id: CategoryId) => `/shop/${id}`,
+  product: (slug: string) => `/products/${slug}`,
+  custom: "/custom-orders",
+  story: "/our-story",
+  craft: "/the-craft",
+  sustainability: "/materials",
+  journal: "/journal",
+  post: (slug: string) => `/journal/${slug}`,
+  markets: "/markets",
+  qr: "/hallo",
+  qrPrint: "/hallo/print",
+  contact: "/contact",
+  faq: "/faq",
+  shipping: "/shipping",
+  returns: "/returns",
+  cart: "/cart",
+  checkout: "/checkout",
+  impressum: "/impressum",
+  privacy: "/datenschutz",
+  withdrawalInfo: "/widerrufsbelehrung",
+  withdraw: "/vertrag-widerrufen",
+  terms: "/agb",
+  accessibility: "/barrierefreiheit",
+} as const;

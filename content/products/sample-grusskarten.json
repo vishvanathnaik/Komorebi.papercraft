@@ -1,0 +1,93 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": false,
+  "purchaseMode": "cart",
+  "customisable": false,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "tags": [],
+  "related": [],
+  "sortOrder": 80,
+  "id": "sample-grusskarten",
+  "slug": "grusskarten-set",
+  "category": "paper-crafts",
+  "name": {
+    "de": "Karten — gefaltet, mit Umschlag",
+    "en": "Cards — folded, with envelopes"
+  },
+  "shortDescription": {
+    "de": "Für Worte, die auf Papier besser klingen.",
+    "en": "For words that sound better on paper."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Grußkarten-Set. Anzahl, Format und Papier ergänzt die Gründerin/der Gründer.",
+    "en": "[SAMPLE TEXT] Greeting card set. The founder adds quantity, format and paper."
+  },
+  "variants": [
+    {
+      "id": "set",
+      "label": {
+        "de": "Set",
+        "en": "Set"
+      },
+      "priceCents": 1400,
+      "stock": "low_stock",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Sofort lieferbar (Beispiel)",
+    "en": "Ready to ship (sample)"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Gefaltete Karten mit Umschlägen",
+        "en": "Folded cards with envelopes"
+      },
+      "placeholderHint": "Karten mit Umschlägen, Draufsicht"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Grußkarten-Set – handgemacht in Berlin",
+      "en": "Greeting card set – handmade in Berlin"
+    },
+    "description": {
+      "de": "Handgemachte Grußkarten mit Umschlag. Beispielprodukt.",
+      "en": "Handmade greeting cards with envelopes. Sample product."
+    }
+  }
+}

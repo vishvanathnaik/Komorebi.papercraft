@@ -1,0 +1,93 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": true,
+  "purchaseMode": "enquiry",
+  "customisable": true,
+  "customisationNote": {
+    "de": "Initialen, Name oder kurzer Text – Technik wird mit der Gründerin/dem Gründer abgestimmt.",
+    "en": "Initials, a name or short text – technique agreed with the founder."
+  },
+  "tags": [],
+  "related": [],
+  "sortOrder": 55,
+  "id": "sample-personalisiertes-notizbuch",
+  "slug": "personalisiertes-notizbuch",
+  "category": "custom-creations",
+  "name": {
+    "de": "Notizbuch mit Namen",
+    "en": "Notebook with a Name"
+  },
+  "shortDescription": {
+    "de": "Ein Notizbuch, das für eine bestimmte Person entsteht.",
+    "en": "A notebook made for one particular person."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Personalisierte Notizbücher als Geschenk. Die Gründerin/der Gründer beschreibt, welche Personalisierungen möglich sind.",
+    "en": "[SAMPLE TEXT] Personalised notebooks as gifts. The founder describes which personalisation options are possible."
+  },
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Nach Absprache",
+    "en": "By arrangement"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Notizbuch mit personalisiertem Einband",
+        "en": "Notebook with personalised cover"
+      },
+      "placeholderHint": "Cover mit Personalisierung, Nahaufnahme"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Personalisiertes Notizbuch – handgemacht als Geschenk",
+      "en": "Personalised notebook – handmade gift"
+    },
+    "description": {
+      "de": "Personalisierte, handgebundene Notizbücher aus Berlin. Jetzt unverbindlich anfragen.",
+      "en": "Personalised handbound notebooks from Berlin. Enquire without obligation."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": false,
+  "purchaseMode": "enquiry",
+  "customisable": true,
+  "customisationNote": {
+    "de": "Namen, Datum oder eine Widmung – Möglichkeiten werden individuell besprochen.",
+    "en": "Names, a date or a dedication – options are discussed individually."
+  },
+  "tags": [],
+  "related": [
+    "sample-koptisches-buch"
+  ],
+  "sortOrder": 60,
+  "id": "sample-gaestebuch",
+  "slug": "gaestebuch-hochzeit",
+  "category": "custom-creations",
+  "name": {
+    "de": "Gästebuch nach Wunsch",
+    "en": "Made-to-order Guest Book"
+  },
+  "shortDescription": {
+    "de": "Für Hochzeiten, Feste und Orte, an denen Menschen etwas hinterlassen.",
+    "en": "For weddings, celebrations and places where people leave a few words behind."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Ein Gästebuch, gemeinsam geplant: Format, Papier, Einband und Personalisierung. Preis und Fertigungszeit nach Absprache.",
+    "en": "[SAMPLE TEXT] A guest book planned together: format, paper, cover and personalisation. Price and lead time on request."
+  },
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Nach Absprache",
+    "en": "By arrangement"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Gästebuch auf einem Tisch bei einer Feier",
+        "en": "Guest book on a table at a celebration"
+      },
+      "placeholderHint": "Gästebuch auf einem gedeckten Tisch"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Personalisiertes Gästebuch – handgebunden in Berlin",
+      "en": "Personalised guest book – handbound in Berlin"
+    },
+    "description": {
+      "de": "Gästebuch nach Wunsch für Hochzeit oder Fest, handgebunden. Anfrage ohne Verpflichtung.",
+      "en": "Made-to-order guest book for weddings or celebrations, handbound. Enquire without obligation."
+    }
+  }
+}

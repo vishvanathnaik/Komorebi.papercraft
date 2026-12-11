@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+/*
+ * Komorebi Papercraft — design tokens
+ * Single source of truth for colour, type and spacing. Documented in docs/BRAND_GUIDELINES.md.
+ * Colour names refer to materials of the studio: paper, ink, thread, moss, bark and filtered light.
+ */
+@theme {
+  --color-washi: #f5f0e6;        /* paper — main background */
+  --color-washi-deep: #ebe3d3;   /* folded paper — secondary surfaces */
+  --color-kraft: #d9ccb4;        /* kraft board — borders, dividers */
+  --color-sumi: #23211d;         /* ink — primary text */
+  --color-sumi-soft: #4a463e;    /* diluted ink — secondary text (AA on washi) */
+  --color-moss: #47522f;         /* moss — primary accent, links, buttons */
+  --color-moss-deep: #343d22;    /* moss in shade — hover */
+  --color-bark: #6f4e37;         /* bark — secondary accent */
+  --color-light: #e3b865;        /* filtered sunlight — highlights only, never text on washi */
+  --color-light-soft: #f3dfb0;   /* sun patch — tinted backgrounds */
+  --color-thread: #a4442f;       /* binding thread (the founder's red Coptic thread) — details, focus ring */
+
+  /* Workshop accents — taken from the founder's linocut prints and bookcloth (see Instagram) */
+  --color-ochre: #c9a24a;        /* linocut ochre */
+  --color-olive: #8c8a45;        /* linocut olive card stock */
+  --color-rust: #9c3b25;         /* rust linocut print */
+  --color-indigo: #26365e;       /* navy bookcloth */
+  --color-bottle: #1f4a3c;       /* bottle-green bookcloth */
+  --color-burgundy: #7a1f2b;     /* burgundy bookcloth */
+
+  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-soft: 2px;
+  --ease-paper: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-washi);
+    color: var(--color-sumi);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-light-soft); color: var(--color-sumi); }
+
+  /* Visible, consistent focus — a thread-red outline that reads on all surfaces */
+  :focus-visible {
+    outline: 2px solid var(--color-thread);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+}
+
+@layer components {
+  .container-page { width: 100%; max-width: 78rem; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 768px) { .container-page { padding-inline: 2.5rem; } }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-sumi-soft);
+  }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 2.875rem; padding: 0.7rem 1.4rem;
+    font-size: 0.95rem; letter-spacing: 0.02em;
+    border-radius: var(--radius-soft);
+    transition: background-color 200ms var(--ease-paper), color 200ms var(--ease-paper), border-color 200ms;
+  }
+  .btn-primary { background: var(--color-moss); color: var(--color-washi); }
+  .btn-primary:hover { background: var(--color-moss-deep); }
+  .btn-outline { border: 1px solid var(--color-sumi); color: var(--color-sumi); }
+  .btn-outline:hover { background: var(--color-sumi); color: var(--color-washi); }
+  .btn[disabled], .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+
+  .link-quiet { text-decoration: underline; text-decoration-color: var(--color-kraft); }
+  .link-quiet:hover { text-decoration-color: currentColor; }
+
+  /* Long-form prose (journal, legal) */
+  .prose-k { max-width: 40rem; }
+  .prose-k h2 { font-size: 1.75rem; margin: 2.5rem 0 0.75rem; }
+  .prose-k h3 { font-size: 1.3rem; margin: 2rem 0 0.5rem; }
+  .prose-k p, .prose-k ul, .prose-k ol { margin: 0 0 1.1rem; }
+  .prose-k ul { list-style: disc; padding-left: 1.25rem; }
+  .prose-k ol { list-style: decimal; padding-left: 1.25rem; }
+  .prose-k a { color: var(--color-moss); text-decoration: underline; }
+  .prose-k blockquote { border-left: 2px solid var(--color-light); padding-left: 1rem; font-family: var(--font-serif); font-size: 1.2rem; }
+  .prose-k strong { font-weight: 600; }
+
+  /* Placeholder marker for owner-supplied content */
+  .ph {
+    background: repeating-linear-gradient(-45deg, #fff6dc, #fff6dc 6px, #fbecc4 6px, #fbecc4 12px);
+    border: 1px dashed var(--color-bark);
+    padding: 0 0.3em;
+    border-radius: 2px;
+    font-style: normal;
+  }
+
+  .field-label { display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 0.35rem; }
+  .field {
+    width: 100%; min-height: 2.875rem; padding: 0.65rem 0.8rem;
+    background: #fffdf8; border: 1px solid #9c8f78; border-radius: var(--radius-soft);
+    color: var(--color-sumi);
+  }
+  .field:focus-visible { outline-offset: 1px; }
+  .field[aria-invalid="true"] { border-color: var(--color-thread); }
+  .field-hint { font-size: 0.85rem; color: var(--color-sumi-soft); margin-top: 0.3rem; }
+  .field-error { font-size: 0.85rem; color: #8a2f1e; margin-top: 0.3rem; }
+}
+
+/* Komorebi: soft dappled light. Purely decorative, static unless motion is welcome. */
+.komorebi-light {
+  background-image:
+    radial-gradient(ellipse 22% 16% at 18% 28%, rgb(243 223 176 / 0.75), transparent 70%),
+    radial-gradient(ellipse 14% 10% at 72% 18%, rgb(243 223 176 / 0.6), transparent 70%),
+    radial-gradient(ellipse 18% 12% at 58% 64%, rgb(243 223 176 / 0.55), transparent 70%),
+    radial-gradient(ellipse 10% 8% at 30% 78%, rgb(243 223 176 / 0.5), transparent 70%),
+    radial-gradient(ellipse 12% 9% at 88% 72%, rgb(243 223 176 / 0.45), transparent 70%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .komorebi-drift { animation: drift 18s ease-in-out infinite alternate; }
+  @keyframes drift {
+    from { transform: translate3d(-1.5%, -1%, 0) scale(1); opacity: 0.85; }
+    to   { transform: translate3d(1.5%, 1%, 0) scale(1.04); opacity: 1; }
+  }
+}
+
+/* Subtle paper grain via SVG noise (no image request) */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  header, footer, [data-demo-banner], [data-consent] { display: none !important; }
+  body { background: white; }
+}

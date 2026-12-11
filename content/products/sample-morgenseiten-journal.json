@@ -1,0 +1,103 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": true,
+  "purchaseMode": "cart",
+  "customisable": false,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "tags": [],
+  "related": [
+    "sample-lichtung-a5"
+  ],
+  "sortOrder": 20,
+  "id": "sample-morgenseiten-journal",
+  "slug": "morgenseiten-journal",
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Morgenseiten — Journal",
+    "en": "Morgenseiten — Journal"
+  },
+  "shortDescription": {
+    "de": "Ein Journal mit weichem Einband für das Schreiben am frühen Tag.",
+    "en": "A soft-cover journal for writing in the early hours."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Ein Journal für tägliches Schreiben. Die Gründerin/der Gründer ergänzt hier, was dieses Buch besonders macht: Papier, Einbandmaterial und für wen es gedacht ist.",
+    "en": "[SAMPLE TEXT] A journal for daily writing. The founder adds here what makes this book special: paper, cover material and who it is meant for."
+  },
+  "variants": [
+    {
+      "id": "standard",
+      "label": {
+        "de": "Standard",
+        "en": "Standard"
+      },
+      "priceCents": 3400,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Wird nach Bestellung gefertigt – Dauer folgt",
+    "en": "Made to order – lead time to be confirmed"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Journal Morgenseiten auf einem Tisch",
+        "en": "Morgenseiten journal on a table"
+      },
+      "placeholderHint": "Journal im Morgenlicht auf Holztisch"
+    },
+    {
+      "src": null,
+      "alt": {
+        "de": "Innenseiten des Journals",
+        "en": "Inside pages of the journal"
+      },
+      "placeholderHint": "Innenseiten"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Morgenseiten – handgemachtes Journal",
+      "en": "Morgenseiten – handmade journal"
+    },
+    "description": {
+      "de": "Handgemachtes Journal aus einer kleinen Berliner Buchbinderei. Beispielprodukt.",
+      "en": "Handmade journal from a small Berlin bindery. Sample product."
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "active": true,
+  "sample": true,
+  "verified": false,
+  "featured": true,
+  "purchaseMode": "cart",
+  "customisable": false,
+  "customisationNote": {
+    "de": null,
+    "en": null
+  },
+  "tags": [],
+  "related": [
+    "sample-lichtung-a5"
+  ],
+  "sortOrder": 30,
+  "id": "sample-skizzenbuch-quer",
+  "slug": "skizzenbuch-querformat",
+  "category": "sketchbooks",
+  "name": {
+    "de": "Weite — Skizzenbuch quer",
+    "en": "Weite — Landscape Sketchbook"
+  },
+  "shortDescription": {
+    "de": "Querformat für Landschaften, Doppelseiten und lange Linien.",
+    "en": "Landscape format for scenery, spreads and long lines."
+  },
+  "description": {
+    "de": "[BEISPIELTEXT] Ein Skizzenbuch im Querformat. Hier beschreibt die Gründerin/der Gründer, für welche Techniken das Papier geeignet ist (z. B. Bleistift, Tusche, Aquarell) – nur, wenn das geprüft ist.",
+    "en": "[SAMPLE TEXT] A landscape sketchbook. Here the founder describes which media the paper suits (e.g. pencil, ink, watercolour) – only once that has been tested."
+  },
+  "variants": [
+    {
+      "id": "standard",
+      "label": {
+        "de": "Standard",
+        "en": "Standard"
+      },
+      "priceCents": 3200,
+      "stock": "in_stock",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": 210,
+    "heightMm": 148,
+    "formatLabel": "A5 quer / landscape",
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": null,
+      "en": null
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": "Sofort lieferbar (Beispiel)",
+    "en": "Ready to ship (sample)"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Skizzenbuch Weite im Querformat, aufgeschlagen",
+        "en": "Weite landscape sketchbook, open"
+      },
+      "placeholderHint": "Skizzenbuch aufgeschlagen mit Zeichnung"
+    },
+    {
+      "src": null,
+      "alt": {
+        "de": "Papierkante im seitlichen Licht",
+        "en": "Paper edge in raking light"
+      },
+      "placeholderHint": "Papierkante im Streiflicht"
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Weite – handgebundenes Skizzenbuch im Querformat",
+      "en": "Weite – handbound landscape sketchbook"
+    },
+    "description": {
+      "de": "Handgebundenes Skizzenbuch im Querformat aus Berlin. Beispielprodukt.",
+      "en": "Handbound landscape sketchbook from Berlin. Sample product."
+    }
+  }
+}
