@@ -1,0 +1,101 @@
+{
+  "id": "marmor",
+  "slug": "notizbuch-marmor",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": false,
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Notizbuch mit Marmorpapier",
+    "en": "Marbled-paper notebook"
+  },
+  "shortDescription": {
+    "de": "Blaues Marmorpapier, Rücken aus königsblauem Buchleinen.",
+    "en": "Blue marbled paper with a royal-blue bookcloth spine."
+  },
+  "description": {
+    "de": "Marmorpapier in Blau und Weiß – jedes Blatt ein Einzelstück. Der Rücken ist mit königsblauem Buchleinen bezogen.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "Marbled paper in blue and white – every sheet unique. The spine is covered in royal-blue bookcloth.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit Marmorpapier",
+      "en": "Quarter binding: bookcloth spine, boards covered in marbled paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: Notizbuch mit blauem Marmorpapier und blauem Leinenrücken",
+        "en": "Illustration: notebook with blue marbled paper and blue cloth spine"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "book",
+        "pattern": "marbled",
+        "spine": "#2448a8",
+        "seed": 8
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Notizbuch mit Marmorpapier – handgebunden in Berlin",
+      "en": "Marbled-paper notebook – hand-bound in Berlin"
+    },
+    "description": {
+      "de": "Blaues Marmorpapier, Rücken aus königsblauem Buchleinen.",
+      "en": "Blue marbled paper with a royal-blue bookcloth spine."
+    }
+  },
+  "tags": [],
+  "related": [
+    "holzschnitt"
+  ],
+  "sortOrder": 15
+}

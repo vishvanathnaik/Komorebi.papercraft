@@ -1,0 +1,101 @@
+{
+  "id": "skizzenbuch-quer",
+  "slug": "skizzenbuch-querformat",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": false,
+  "category": "sketchbooks",
+  "name": {
+    "de": "Skizzenbuch im Querformat",
+    "en": "Landscape sketchbook"
+  },
+  "shortDescription": {
+    "de": "Querformat für Landschaften und Doppelseiten, Deckel in bemaltem Grün.",
+    "en": "Landscape format for scenery and spreads, with a painted green cover."
+  },
+  "description": {
+    "de": "Im Querformat ist Platz für Landschaften, Panoramen und lange Zeilen. Das Papier wählen wir passend zu deinem Werkzeug: Bleistift, Tusche oder Aquarell.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "The landscape format makes room for scenery, panoramas and long lines. We choose the paper to suit your tools: pencil, ink or watercolour.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit handbemaltem Papier",
+      "en": "Quarter binding: bookcloth spine, boards covered in hand-painted paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: Skizzenbuch im Querformat mit grünem Deckel",
+        "en": "Illustration: landscape sketchbook with green cover"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "landscape",
+        "pattern": "forest",
+        "spine": "#3f6b37",
+        "seed": 6
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Handgebundenes Skizzenbuch im Querformat aus Berlin",
+      "en": "Hand-bound landscape sketchbook from Berlin"
+    },
+    "description": {
+      "de": "Querformat für Landschaften und Doppelseiten, Deckel in bemaltem Grün.",
+      "en": "Landscape format for scenery and spreads, with a painted green cover."
+    }
+  },
+  "tags": [],
+  "related": [
+    "waldboden"
+  ],
+  "sortOrder": 30
+}

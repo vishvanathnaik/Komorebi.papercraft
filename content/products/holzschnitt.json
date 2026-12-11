@@ -1,0 +1,101 @@
+{
+  "id": "holzschnitt",
+  "slug": "notizbuch-holzschnitt",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": false,
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Notizbuch mit Musterpapier",
+    "en": "Patterned-paper notebook"
+  },
+  "shortDescription": {
+    "de": "Kleines Druckmuster in Blau auf Creme, Rücken aus blauem Buchleinen.",
+    "en": "A small blue print pattern on cream, with a blue bookcloth spine."
+  },
+  "description": {
+    "de": "Ein ruhiges, kleines Druckmuster in Blau auf cremefarbenem Papier. Der Rücken ist mit blauem Buchleinen bezogen.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "A calm, small print pattern in blue on cream paper. The spine is covered in blue bookcloth.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit gemustertem Papier",
+      "en": "Quarter binding: bookcloth spine, boards covered in patterned paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: Notizbuch mit blau gemustertem Papier und blauem Rücken",
+        "en": "Illustration: notebook with blue patterned paper and blue spine"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "book",
+        "pattern": "woodblock",
+        "spine": "#2448a8",
+        "seed": 2
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Notizbuch mit Musterpapier – handgebunden in Berlin",
+      "en": "Patterned-paper notebook – hand-bound in Berlin"
+    },
+    "description": {
+      "de": "Kleines Druckmuster in Blau auf Creme, Rücken aus blauem Buchleinen.",
+      "en": "A small blue print pattern on cream, with a blue bookcloth spine."
+    }
+  },
+  "tags": [],
+  "related": [
+    "marmor"
+  ],
+  "sortOrder": 16
+}

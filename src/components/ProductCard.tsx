@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Photo } from "./Photo";
 import type { Motif, CardTone } from "./Linocut";
+import type { BookRenderSpec } from "./BookRender";
 import { Price } from "./Price";
 import { StockBadge } from "./StockBadge";
 import { href, type Locale } from "@/lib/i18n";
@@ -19,7 +20,7 @@ export type ProductCardData = {
   multiplePrices: boolean;
   stock: Product["variants"][number]["stock"];
   sample: boolean;
-  image: { src: string | null; alt: string; hint?: string; motif?: Motif; tone?: CardTone };
+  image: { src: string | null; alt: string; hint?: string; motif?: Motif; tone?: CardTone; render?: BookRenderSpec };
 };
 
 export function toCardData(p: Product, locale: Locale, t: Dictionary): ProductCardData {
@@ -36,7 +37,7 @@ export function toCardData(p: Product, locale: Locale, t: Dictionary): ProductCa
     multiplePrices: new Set(prices).size > 1,
     stock: available.stock,
     sample: p.sample,
-    image: { src: p.images[0].src, alt: p.images[0].alt[locale], hint: p.images[0].placeholderHint, motif: p.images[0].motif, tone: p.images[0].tone },
+    image: { src: p.images[0].src, alt: p.images[0].alt[locale], hint: p.images[0].placeholderHint, motif: p.images[0].motif, tone: p.images[0].tone, render: p.images[0].render },
   };
 }
 
@@ -52,7 +53,7 @@ export function ProductCard({ p, locale, t, priority }: { p: ProductCardData; lo
   return (
     <article className="group relative flex flex-col">
       <div className="relative">
-        <Photo tone={categoryTone[p.category] ?? "light"} src={p.image.src} motif={p.image.motif} cardTone={p.image.tone} alt={p.image.alt} hint={p.image.hint} placeholderLabel={t.common.photoPlaceholder} ratio="4/5" priority={priority} sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" />
+        <Photo tone={categoryTone[p.category] ?? "light"} src={p.image.src} motif={p.image.motif} cardTone={p.image.tone} render={p.image.render} renderLabel={t.common.illustrationLabel} alt={p.image.alt} hint={p.image.hint} placeholderLabel={t.common.photoPlaceholder} ratio="4/5" priority={priority} sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" />
         {p.sample ? (
           <span className="absolute left-3 top-3 rounded-sm bg-sumi px-2 py-0.5 text-[0.68rem] uppercase tracking-wider text-washi">{t.common.sample}</span>
         ) : null}

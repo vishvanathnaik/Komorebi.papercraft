@@ -30,6 +30,16 @@ const imageSchema = z.object({
   /** Linocut illustration shown while src is null */
   motif: z.enum(["sun", "needle", "signatures", "coptic", "book", "openbook", "marbled", "cards", "press", "leaves", "awl", "stack", "market"]).optional(),
   tone: z.enum(["olive", "ochre", "rust", "brown", "moss", "indigo", "paper"]).optional(),
+  /** Generated book illustration (labelled as such) shown while src is null */
+  render: z
+    .object({
+      kind: z.enum(["book", "pocket", "landscape", "boxset"]),
+      pattern: z.enum(["sunset", "lagoon", "forest", "dusk", "marbled", "woodblock", "linen", "ember"]),
+      spine: z.string().regex(/^#[0-9a-f]{6}$/i),
+      seed: z.number().int().optional(),
+      bg: z.string().optional(),
+    })
+    .optional(),
 });
 
 const variantSchema = z.object({

@@ -107,7 +107,8 @@ export default async function ProductPage({ params }: Props) {
 
       <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16">
         <ProductGallery
-          images={p.images.map((i) => ({ src: i.src, alt: i.alt[locale], hint: i.placeholderHint, motif: i.motif, tone: i.tone }))}
+          images={p.images.map((i) => ({ src: i.src, alt: i.alt[locale], hint: i.placeholderHint, motif: i.motif, tone: i.tone, render: i.render }))}
+          renderLabel={t.common.illustrationLabel}
           label={t.product.gallery}
           showLabel={p.images.map((_, i) => t.product.showImage(i + 1))}
           placeholderLabel={t.common.photoPlaceholder}

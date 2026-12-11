@@ -38,6 +38,7 @@ const de = {
       "Beispielprodukt zur Demonstration. Name, Preis und alle Angaben werden durch echte Produktdaten ersetzt.",
     samplePrice: "Beispielpreis",
     priceOnRequest: "Preis auf Anfrage",
+    illustrationLabel: "Illustration – echtes Foto folgt",
     readMore: "Weiterlesen",
     discover: "Entdecken",
     learnMore: "Mehr erfahren",

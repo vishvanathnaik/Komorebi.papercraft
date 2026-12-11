@@ -1,0 +1,102 @@
+{
+  "id": "abendrot",
+  "slug": "notizbuch-abendrot",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": true,
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Notizbuch „Abendrot“",
+    "en": "Notebook “Abendrot”"
+  },
+  "shortDescription": {
+    "de": "Gestreiftes, handbemaltes Papier in Abendfarben, Rücken aus orangem Buchleinen.",
+    "en": "Striped hand-painted paper in sunset colours, with an orange bookcloth spine."
+  },
+  "description": {
+    "de": "Warme Streifen von Türkis über Orange bis Rosé, wie ein Himmel kurz nach Sonnenuntergang. Der Rücken ist mit orangem Buchleinen bezogen.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "Warm bands from teal through orange to rose, like the sky just after sunset. The spine is covered in orange bookcloth.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit handbemaltem Papier",
+      "en": "Quarter binding: bookcloth spine, boards covered in hand-painted paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: Notizbuch mit gestreiftem Abendrot-Papier und orangem Leinenrücken",
+        "en": "Illustration: notebook with striped sunset paper and orange cloth spine"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "book",
+        "pattern": "sunset",
+        "spine": "#e8902e",
+        "seed": 4
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Notizbuch „Abendrot“ – handgebunden in Berlin",
+      "en": "Notebook “Abendrot” – hand-bound in Berlin"
+    },
+    "description": {
+      "de": "Gestreiftes, handbemaltes Papier in Abendfarben, Rücken aus orangem Buchleinen.",
+      "en": "Striped hand-painted paper in sunset colours, with an orange bookcloth spine."
+    }
+  },
+  "tags": [],
+  "related": [
+    "lagune",
+    "blaue-stunde"
+  ],
+  "sortOrder": 11
+}

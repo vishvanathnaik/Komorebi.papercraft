@@ -36,6 +36,7 @@ const en: Dictionary = {
     sampleProductNote:
       "Sample product for demonstration. Name, price and all details will be replaced with real product data.",
     samplePrice: "Sample price",
+    illustrationLabel: "Illustration – real photo to follow",
     priceOnRequest: "Price on request",
     readMore: "Read more",
     discover: "Discover",

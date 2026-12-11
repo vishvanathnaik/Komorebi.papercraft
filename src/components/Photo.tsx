@@ -1,6 +1,13 @@
 import Image from "next/image";
 import { isStock } from "@/config/stock-photos";
 import { LinocutTile, type Motif, type CardTone } from "./Linocut";
+import { BookRender, type BookRenderSpec } from "./BookRender";
+
+function uidFrom(a: string, n: number, r: string) {
+  let h = n * 31;
+  for (const ch of a + r) h = (h * 33 + ch.charCodeAt(0)) >>> 0;
+  return h.toString(36);
+}
 
 const cardTone: Record<string, CardTone> = { light: "ochre", moss: "olive", bark: "rust", deep: "brown", ochre: "ochre", rust: "rust", indigo: "indigo" };
 
@@ -20,6 +27,10 @@ type PhotoProps = {
   seed?: number;
   caption?: string;
   cardTone?: CardTone;
+  /** Generated book illustration (takes precedence over motif) */
+  render?: BookRenderSpec;
+  /** Label shown on generated illustrations, e.g. "Illustration – echtes Foto folgt" */
+  renderLabel?: string;
 };
 
 const tones = {
@@ -49,6 +60,8 @@ export function Photo({
   seed = 7,
   caption,
   cardTone: cardToneOverride,
+  render,
+  renderLabel,
 }: PhotoProps) {
   return (
     <div className={`@container relative overflow-hidden ${tones[tone]} ${className}`} style={{ aspectRatio: ratio }}>
@@ -61,6 +74,8 @@ export function Photo({
             </span>
           ) : null}
         </>
+      ) : render ? (
+        <BookRender spec={render} uid={uidFrom(alt, render.seed ?? 0, ratio)} label={alt} caption={renderLabel} />
       ) : (
         <LinocutTile motif={motif ?? "sun"} tone={cardToneOverride ?? cardTone[tone]} seed={seed} caption={caption} label={alt} />
       )}

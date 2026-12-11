@@ -4,7 +4,7 @@
   "active": true,
   "sample": false,
   "verified": false,
-  "featured": true,
+  "featured": false,
   "category": "handbound-books",
   "name": {
     "de": "Koptisch gebundene Bücher",
@@ -101,7 +101,7 @@
   },
   "tags": [],
   "related": [
-    "notizbuecher",
+    "buch-set",
     "auftragsarbeiten"
   ],
   "sortOrder": 10

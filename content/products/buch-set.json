@@ -1,0 +1,102 @@
+{
+  "id": "buch-set",
+  "slug": "buch-set-im-kasten",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": true,
+  "category": "handbound-books",
+  "name": {
+    "de": "Buch-Set im Kasten",
+    "en": "Book set in a box"
+  },
+  "shortDescription": {
+    "de": "Mehrere Notizbücher in einem bezogenen Kasten – ein Geschenk, das bleibt.",
+    "en": "Several notebooks in a cloth-covered box – a gift that lasts."
+  },
+  "description": {
+    "de": "Drei Bücher in unterschiedlichen Papieren, zusammen in einem passenden, bezogenen Kasten. Farben und Anzahl stellen wir gemeinsam zusammen.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "Three books in different papers, together in a matching covered box. We put together colours and number of books with you.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit handbemaltem Papier",
+      "en": "Quarter binding: bookcloth spine, boards covered in hand-painted paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: geöffneter dunkler Kasten mit drei bunten Notizbüchern",
+        "en": "Illustration: open dark box with three colourful notebooks"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "boxset",
+        "pattern": "sunset",
+        "spine": "#e8902e",
+        "seed": 9
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Handgebundenes Buch-Set im Kasten – Geschenk aus Berlin",
+      "en": "Hand-bound book set in a box – a gift from Berlin"
+    },
+    "description": {
+      "de": "Mehrere Notizbücher in einem bezogenen Kasten – ein Geschenk, das bleibt.",
+      "en": "Several notebooks in a cloth-covered box – a gift that lasts."
+    }
+  },
+  "tags": [],
+  "related": [
+    "abendrot",
+    "taschennotizbuch"
+  ],
+  "sortOrder": 8
+}

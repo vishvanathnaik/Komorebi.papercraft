@@ -1,0 +1,101 @@
+{
+  "id": "taschennotizbuch",
+  "slug": "taschennotizbuecher",
+  "active": true,
+  "sample": false,
+  "verified": false,
+  "featured": false,
+  "category": "notebooks-journals",
+  "name": {
+    "de": "Taschennotizbücher",
+    "en": "Pocket notebooks"
+  },
+  "shortDescription": {
+    "de": "Klein genug für jede Jackentasche – mit leuchtend bemalten Deckeln.",
+    "en": "Small enough for any coat pocket – with brightly painted covers."
+  },
+  "description": {
+    "de": "Kleine Notizbücher für unterwegs, mit leuchtend bemalten Deckeln und Leinenrücken. Schön auch als Set oder kleines Geschenk.\n\nDie Abbildung ist eine Illustration, kein Foto. Jedes Buch ist ein Unikat: Farbverläufe und Muster des Papiers fallen immer etwas anders aus. Format, Papier (blanko, liniert, gepunktet) und Seitenzahl stimmen wir bei deiner Anfrage ab – dann nenne ich dir auch Preis und Zeitrahmen.",
+    "en": "Small notebooks for on the go, with brightly painted covers and cloth spines. Lovely as a set or a small gift.\n\nThe picture is an illustration, not a photo. Every book is one of a kind: the colours and patterns of the paper always turn out a little differently. We agree format, paper (plain, lined, dotted) and page count when you enquire – I’ll also give you the price and timeframe then."
+  },
+  "purchaseMode": "enquiry",
+  "variants": [
+    {
+      "id": "anfrage",
+      "label": {
+        "de": "Auf Anfrage",
+        "en": "On request"
+      },
+      "priceCents": null,
+      "stock": "made_to_order",
+      "shopifyVariantId": null
+    }
+  ],
+  "specs": {
+    "widthMm": null,
+    "heightMm": null,
+    "formatLabel": null,
+    "pageCount": null,
+    "paper": {
+      "de": null,
+      "en": null
+    },
+    "paperWeightGsm": null,
+    "binding": {
+      "de": "Halbgewebeband: Rücken aus Buchleinen, Deckel mit handbemaltem Papier",
+      "en": "Quarter binding: bookcloth spine, boards covered in hand-painted paper"
+    },
+    "cover": {
+      "de": null,
+      "en": null
+    },
+    "colours": {
+      "de": null,
+      "en": null
+    },
+    "materials": {
+      "de": null,
+      "en": null
+    }
+  },
+  "productionTime": {
+    "de": null,
+    "en": null
+  },
+  "customisable": true,
+  "customisationNote": {
+    "de": "Farben, Format und Papier nach Wunsch",
+    "en": "Colours, format and paper to your wishes"
+  },
+  "images": [
+    {
+      "src": null,
+      "alt": {
+        "de": "Illustration: zwei kleine Notizbücher mit rot-orange bemalten Deckeln",
+        "en": "Illustration: two small notebooks with red-orange painted covers"
+      },
+      "placeholderHint": "Cover frontal, Tageslicht",
+      "render": {
+        "kind": "pocket",
+        "pattern": "ember",
+        "spine": "#8e1b2b",
+        "seed": 3
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "de": "Handgebundene Taschennotizbücher aus Berlin",
+      "en": "Hand-bound pocket notebooks from Berlin"
+    },
+    "description": {
+      "de": "Klein genug für jede Jackentasche – mit leuchtend bemalten Deckeln.",
+      "en": "Small enough for any coat pocket – with brightly painted covers."
+    }
+  },
+  "tags": [],
+  "related": [
+    "abendrot"
+  ],
+  "sortOrder": 17
+}

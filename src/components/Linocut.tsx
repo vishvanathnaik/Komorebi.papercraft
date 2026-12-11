@@ -1,3 +1,4 @@
+import { BookDefs } from "./BookRender";
 /**
  * Linocut-style illustrations, drawn in the spirit of the founder's hand-carved
  * KOM◯REBI business cards: one ink colour on a coloured card, radiating cut
@@ -297,6 +298,7 @@ export function LinocutDefs() {
   return (
     <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: "absolute" }}>
       <defs>
+        <BookDefs />
         <filter id="kp-rough" x="-5%" y="-5%" width="110%" height="110%">
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n" />
           <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" />
